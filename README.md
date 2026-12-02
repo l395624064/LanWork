@@ -2,7 +2,7 @@
 
 LanWork 局域网任务协作软件的 Windows 安装包、版本更新与发布说明。
 
-[下载最新版 Windows x64](https://github.com/l395624064/LanWork/releases/latest/download/LanWork-Windows-x64.zip) · [查看所有发行版本](https://github.com/l395624064/LanWork/releases)
+[下载最新版 Windows x64](https://github.com/l395624064/LanWork/releases/latest/download/LanWork-Windows-x64.zip) · [查看所有发行版本](https://github.com/l395624064/LanWork/releases) · [在线使用手册与图文 QA](https://github.com/l395624064/LanWork/blob/main/docs/manual.md)
 
 ## 版本说明
 
