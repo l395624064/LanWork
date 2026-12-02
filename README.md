@@ -7,6 +7,12 @@ LanWork 局域网任务协作软件的 Windows 安装包、版本更新与发布
 ## 版本说明
 
 <!-- lanwork:releases:start -->
+### [v1.3.3](https://github.com/l395624064/LanWork/releases/tag/v1.3.3)
+
+- 修复局域网入群时被提示填写 GitHub 仓库的问题，可从群主分享的邀请中识别成员入口。
+- 使用手册和错误弹窗改为打开 GitHub 上的在线图文手册，错误码直达对应的 QA。手册修订后无需升级客户端。
+- 仓库首页在发布正式版后自动同步版本说明，并保留历史版本。
+
 ### [v1.3.2](https://github.com/l395624064/LanWork/releases/tag/v1.3.2)
 
 - 本机控制器可保存多套执行器方案，随时更换或解除队列关联。
