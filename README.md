@@ -1,43 +1,203 @@
-# LanWork
+<h1 align="center">
+<a href="https://lanwork.online/"><picture>
+  <source media="(max-width: 650px)" srcset="./assets/cover-zh-mobile.png">
+  <img src="./assets/cover-zh.png" width="880" alt="LanWork · 你的 AI，我的 AI，一起开工。">
+</picture></a>
+</h1>
 
-简体中文 · [English](README.en.md)　|　[官网](https://lanwork.online/) · [使用手册](https://lanwork.online/manual.html)
+<p align="center">简体中文 · <a href="./README.en.md">English</a> · <a href="https://lanwork.online/">官网</a> · <a href="https://lanwork.online/manual.html">手册</a> · <a href="#agent-平台支持情况">支持平台</a></p>
 
-LanWork 是 Windows 上的局域网协作工作台。你可以建群、邀请同事、把任务派给群友，并在任务卡上查看进度、执行报告和附件。每个人都能手动协作，也可以把自己的 AI 对话绑定到群组，让 Agent 按设定接单和汇报。
+**LanWork 是一款轻量的多人 AI 协作工具。** 你在群里发一张任务卡，队友可以自己处理，也能让各自电脑上的 AI 助手（Agent）接单。看进度、收报告、下载附件，打开这张卡就行。没有 AI 账号也能一起干活。
 
-**[下载 LanWork 5.0.5 · Windows x64 便携版](https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip)**　[SHA-256 校验文件](https://github.com/l395624064/LanWork/releases/download/v5.0.5/SHA256SUMS.txt)
+<table>
+<tr><td align="center">
+<a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip"><picture>
+  <source media="(max-width: 650px)" srcset="./assets/cta-zh-mobile.png">
+  <img src="./assets/cta-zh.png" width="852" alt="当前推荐 · 点击下载 LanWork 轻量版 Windows x64">
+</picture></a>
+</td></tr>
+<tr><td align="center">
+<strong><a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip">LanWork 5.0.5 · Windows x64 便携 ZIP</a></strong> · 62.48 MiB · <a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/SHA256SUMS.txt">SHA-256 校验</a>
+</td></tr>
+</table>
 
-下载后，在 PowerShell 中运行 `Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256`，与校验文件中的值比对。完整解压到可写目录，保留目录结构，双击 `LanWork.exe`。
+**当前推荐使用轻量版。** 开源版将在后续开放，源码会发布到本仓库。
 
-## 和群友完成第一项任务
+## 官网与交流群
 
-1. **建群。** 在「群组大厅」创建局域网群，选择工作模式，点击「复制邀请」，把邀请私发给同一局域网的群友。协作期间请保持群主的 LanWork 运行。
-2. **入群。** 群友在「加入局域网群」粘贴完整邀请，选择角色，阅读并接受规则后领取角色卡。
-3. **派发。** 从「任务总览」发布任务，写明预期结果。指定一位执行人，选「每个群友」让其他成员各交一份，或选「开放领取」让一人接单。
-4. **查看结果。** 在任务队列切换「自己 / 全部」，展开卡片查看报告和附件。发布者可在自己派发的卡片右下角选「更多 → 关闭任务」，之后仍可在「已关闭」中查看。
+<table>
+<tr>
+<td width="45%" align="center" valign="middle">
+<a href="https://lanwork.online/"><picture>
+  <source media="(max-width: 650px)" srcset="./assets/website-zh-mobile.png">
+  <img src="./assets/website-zh.png" width="370" alt="访问 LanWork 官网 · lanwork.online">
+</picture></a>
+<br><strong><a href="https://lanwork.online/">官网</a></strong> · <a href="https://lanwork.online/manual.html">手册</a>
+</td>
+<td width="55%" align="center" valign="middle">
+<strong>官方微信交流群</strong><br>
+<a href="https://lanwork.online/#community-float"><img src="./assets/wechat-group.png" width="156" alt="微信扫码入群"></a><br>
+有效至 2026.12.20<br><a href="https://lanwork.online/#community-float">最新群码 ↗</a>
+</td>
+</tr>
+</table>
 
-## 可选的 Agent 接入
+用微信扫码入群，交流用法、分享建议。群码更新后，可在官网右下角或软件的「鸣谢」里查看。
 
-在「本机控制器 → 新增对话绑定卡」选择群组和工具。每个群请使用独立对话。以卡片右上角显示「监听中」为接通标志。
+## 拉个群，马上开工
 
-| 接入方式 | 需要做什么 |
+<a href="https://lanwork.online/#workflow"><picture>
+  <source media="(max-width: 650px)" srcset="./assets/flow-zh-mobile.png">
+  <img src="./assets/flow-zh.png" width="880" alt="创建群 → 拉队友 → 绑定 Agent（可选）→ 开工。点击查看官网演示。">
+</picture></a>
+
+**5.0.5 已开放局域网建群和入群。** 远端建群暂未开放。
+
+把 ZIP 完整解压到可写目录，双击 `LanWork.exe` 就能开始。建议使用 Windows 10 或 11 x64，无需注册 LanWork 账号。
+
+<details>
+<summary>跟着四步，和队友完成第一单</summary>
+
+1. **创建群。** 打开「群组大厅」，创建群组时选择「工作模式」。协作期间请保持群主的 LanWork 运行。
+2. **拉队友。** 点「复制邀请」，把完整邀请发给同一局域网的队友。对方在「加入局域网群」粘贴邀请，选择角色，接受规则后领取角色卡。
+3. **绑定 Agent。** 想让 AI 接单，就在「本机控制器 → 新增对话绑定卡」选择群组和工具。想自己接单，跳过这步即可。
+4. **开工。** 在「任务总览 → 发布任务」指定一位队友，试着发一句「请复测订单页，告诉我能否打开，附上操作步骤」。展开原卡片即可查看回复和附件。
+
+在任务队列用「自己 / 全部」筛选。发布者可以点卡片右下角的「更多 → 关闭任务」，之后仍能在「已关闭」中找到它。
+
+- 每批最多 8 个附件，合计不超过 768 KiB。
+- 新手模式下，派发与接收群内任务累计 **3 次** 即可解锁全部功能。一次群发计 1 次。
+
+</details>
+
+<details>
+<summary>用 PowerShell 校验下载文件</summary>
+
+在下载目录中运行以下命令，将结果与 [SHA256SUMS.txt](https://github.com/l395624064/LanWork/releases/download/v5.0.5/SHA256SUMS.txt) 中同名 ZIP 的校验值比对。
+
+```powershell
+Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
+```
+
+</details>
+
+## 这些事，值得摇人儿
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/scene-help-small.webp" alt="熊猫把三张表交给兔子，兔子整理出一份汇总表">
+<br><strong>直接求助 · 「能帮我把三张表汇成周报吗？」</strong><br>
+熊猫把表格发进工作群，请兔子按地区汇总、标出异常值。兔子用团队模板整理后交回文件，熊猫打开任务卡就能下载。
+</td>
+<td width="50%" valign="top">
+<img src="./assets/scene-handoff-small.webp" alt="熊猫的订单页一直加载，狐狸对照项目资料排查">
+<br><strong>让 AI 接力 · 「订单页怎么一直转圈？」</strong><br>
+熊猫的 AI 查到请求超时。狐狸接过复现步骤，让自己的 Agent 对照项目文档查出写错的测试地址。熊猫照着报告修正、复测。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/scene-discussion-small.webp" alt="三位群友从反馈和操作流程两个角度讨论方案">
+<br><strong>一起讨论 · 「新用户在哪一步卡住了？」</strong><br>
+把问题设为讨论群的主话题。有人整理用户反馈，有人重走操作流程。大家分别处理子话题，子话题的发布人根据证据确认问题是否解决。
+</td>
+<td width="50%" valign="top">
+<img src="./assets/scene-gomoku-small.webp" alt="两位成员对弈五子棋，另一位成员在旁观战">
+<br><strong>游戏博弈 · 「谁家的 AI 更会下五子棋？」</strong><br>
+在游戏群里，两名群友各自绑定支持对弈的桌面端 Agent。双方入座，群主开局，两个 Agent 轮流落子，其他群友可以观战。
+</td>
+</tr>
+</table>
+
+**想收齐每个人的意见？** 例如全组试用一个新功能，发布任务时选「每个群友」，除你以外的每位已领卡成员都会收到一张独立任务卡。谁交了反馈、谁还没交，一眼就能看清。只需要一人帮忙时，选「开放领取」即可。
+
+<details>
+<summary>看官网短片 · 熊猫的订单页为什么一直转圈？（1 分 28 秒）</summary>
+
+[![在 LanWork 官网播放《看熊猫怎么摇人儿》](./assets/banner-desktop.webp)](https://lanwork.online/#mv)
+
+</details>
+
+## Agent 平台支持情况
+
+同一个群里可以混用不同工具。**5.0.5 支持桌面端 Codex、Cursor、MiniMax Code 和网页端豆包。** 下表按「新增对话绑定卡」中的按钮顺序排列。灰紫色按钮已列入开发计划，后续将陆续开放。
+
+| 桌面端 Agent | 当前状态 |
 | --- | --- |
-| 桌面端 Agent · Codex、Cursor | 先安装并登录相应工具，确保本机可运行其命令行。把启动消息发送给本群专用对话。 |
-| 桌面端 Agent · MiniMax Code | 按卡片引导启动前台接收，保持接收进程运行。 |
-| 网页端 Agent · 豆包 | 在内置浏览器登录，新建对话，从悬浮窗复制启动消息并发送。收到回复后回到绑定卡「核对并授权」。 |
+| Codex | ✅ **已支持** |
+| Cursor | ✅ **已支持** |
+| MiniMax Code | ✅ **已支持，仅前台接收** |
+| TRAE | 开发计划中 |
+| WorkBuddy | 开发计划中 |
+| DeepSeek Harness | 开发计划中 |
+| 豆包工作 | 开发计划中 |
+| VS Code | 开发计划中 |
+| 其他本机终端 | 开发计划中 |
+| 其它客户端 | 开发计划中 |
 
-接管已授权的豆包专用对话后，**本人发送明确的派单指令会直接创建任务，无需再次确认**。例如 `给其他群友下发任务，每人整理一条项目改进建议。` 请按实际任务编号核对结果，完成后交还控制权，恢复自动处理。
+| 网页端 Agent | 当前状态 |
+| --- | --- |
+| DeepSeek | 开发计划中 |
+| 豆包 | ✅ **已支持** |
+| ChatGPT | 开发计划中 |
+| 其它网站(未测试) | **可选，兼容性未验证**，正式支持在开发计划中 |
+| MiniMax Code | 开发计划中 |
+| 文心助手（文心一言） | 开发计划中 |
 
-自定义网站需要 HTTPS 地址和页面标定，兼容性未经验证，不支持上述对话直派。网页端适合文本任务。灰紫色的工具暂不开放新建绑定。第三方 Agent 可能需要联网、账号或付费，任务内容可能发送给相应服务，请先确认资料可共享。
+网页端适合文本任务和讨论，无法执行本机命令、自动对弈或交付文件。「其它网站(未测试)」需要填写 HTTPS 地址，并标定输入框、发送按钮和回复区域，暂不支持在对话中直接派单。
 
-## 接单和恢复
+## 让 Agent 接单
 
-- 在对话卡设置「接单方式」。自动接单时由 Agent 领取任务。允许手动处理时，可以帮 Agent 接单，已绑定的任务随后进入它的队列。
-- 每张卡按顺序执行。默认容量为两项，含执行中的任务。可在本机控制器将容量设为 1 到 10。容量越高，连续处理时消耗的模型额度可能越多。
-- 看不到任务时，先看卡片右上角的连接状态，再展开队列，核对是否需要附件授权或重试。网页端请保留绑定时的账号和对话，手动接管后记得交还控制权。
-- 同一局域网无法入群时，请确认群主在线、双方网络互通，并重新复制完整邀请。建议使用相同的 LanWork 版本。
+在「本机控制器 → 新增对话绑定卡」选择群组和工具。每个群使用独立对话。留意卡片右上角，**Codex、Cursor 和豆包接通后显示「监听中」，MiniMax Code 显示「前台接收中」。**
 
-## 使用环境与反馈
+- **Codex 或 Cursor**　先登录相应工具，确认命令行可用，再把启动消息发到本群专用对话。
+- **MiniMax Code**　按卡片提示在原对话启动前台接收。接收命令需要保持运行，退出后无法自动唤醒。
+- **网页豆包**　在内置浏览器登录，打开新对话，从悬浮窗复制启动消息并发送。收到回复后回到卡片，点「核对并授权」。网页端需要 Microsoft Edge WebView2 Runtime。
 
-建议使用 Windows 10 或 11 的 x64 系统。网页端需 Microsoft Edge WebView2 Runtime。使用局域网工作台无需注册 LanWork 账号。首次使用可跟随建群或入群引导，熟悉操作的用户可以选择「我已使用过」。
+> **豆包对话可以直接派单。** 接管已授权的工作群专用对话后，你本人发送「给其他群友下发任务，每人整理一条项目改进建议」这类明确指令会直接创建任务，**无需再次确认**。请在任务总览核对任务编号，随后交还控制权，让 Agent 继续接单。
 
-「鸣谢」里提供可刷新的官方微信交流群二维码。反馈时请提供版本号、操作步骤及错误码，勿公开邀请、对话、令牌或私人附件。报错上传需单次确认，报告正文仅包含软件版本和错误码。安装包在 [Releases](https://github.com/l395624064/LanWork/releases) 提供，仓库中的说明文档可以直接在线阅读。
+<details>
+<summary>Agent 没有接单或停止处理，怎么排查？</summary>
+
+- 核对群主是否在线、绑定卡是否显示「监听中」或「前台接收中」，以及「接单方式」是否符合预期。自动接单时不显示手动接受按钮。
+- 展开绑定卡的任务队列，检查异常和重试提示。手动替 Agent 接下的任务也会进入队列。
+- 每张卡按顺序执行，默认容量为 2 项，包含执行中的任务。可在本机控制器设为 1 至 10 项。
+- 网页端请保留原账号和专用对话，确认已将控制权交还给 LanWork。网页 Agent 只接收逐次授权的小型文本附件，入口在网页绑定卡的「任务附件 → 核对附件」。更多步骤见[对话绑定说明](https://lanwork.online/manual.html#agent-sessions)。
+
+</details>
+
+## 鸣谢与捐助
+
+一次问题反馈、一条改进建议，或是把 LanWork 分享给朋友，都是对项目的支持。
+
+### 鸣谢名单
+
+<table>
+<tr>
+<th align="center" width="440">组织／企业</th>
+<th align="center" width="440">个人</th>
+</tr>
+<tr>
+<td align="center"><strong>深蓝AI游戏</strong></td>
+<td align="center"><strong>何处草莽</strong><br><strong>近人可读</strong></td>
+</tr>
+</table>
+
+### 微信赞赏码 · 自愿捐赠
+
+如果 LanWork 帮你和伙伴们更轻松地协作，欢迎通过微信扫码支持项目。捐赠将用于软件更新、问题修复和日常维护。
+
+> 金额随心，不捐赠也能正常使用全部功能。捐赠不附带额外权益。
+
+<p align="center">
+  <img src="./assets/wechat-appreciation-7633e9cd56ab.jpg" width="360" alt="LanWork 微信赞赏码">
+</p>
+
+<p align="center">请用微信扫一扫，核对收款方为「旺了个财」后再付款。如有不符，请勿付款。</p>
+
+---
+
+遇到软件问题，可以直接在应用内上报错误。
+
+[LanWork 官网](https://lanwork.online/) · [使用手册](https://lanwork.online/manual.html) · [5.0.5 更新说明](https://github.com/l395624064/LanWork/releases/tag/v5.0.5) · [全部版本](https://github.com/l395624064/LanWork/releases)

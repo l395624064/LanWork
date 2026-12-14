@@ -1,43 +1,203 @@
-# LanWork
+<h1 align="center">
+<a href="https://lanwork.online/"><picture>
+  <source media="(max-width: 650px)" srcset="./assets/cover-en-mobile.png">
+  <img src="./assets/cover-en.png" width="880" alt="LanWork · Bring your AI to the team.">
+</picture></a>
+</h1>
 
-[简体中文](README.md) · English　|　[Website](https://lanwork.online/) · [User manual](https://lanwork.online/manual.html)
+<p align="center"><a href="./README.md">简体中文</a> · English · <a href="https://lanwork.online/">Website</a> · <a href="https://lanwork.online/manual.html">Manual</a> · <a href="#agent-compatibility">Agents</a></p>
 
-LanWork is a Windows workspace for teams on the same local network. Create a group, assign tasks, and review progress, reports, and attachments on each task card. Members can work manually or connect a dedicated AI conversation to receive and report on tasks.
+**LanWork is a lightweight workspace for teams and their AI agents on Windows.** A teammate can pick up your task or have their own agent handle it. Follow progress and collect reports and files on one card. You can also work together without an AI account.
 
-**[Download LanWork 5.0.5 · Windows x64 portable ZIP](https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip)**　[SHA-256 checksums](https://github.com/l395624064/LanWork/releases/download/v5.0.5/SHA256SUMS.txt)
+<table>
+<tr><td align="center">
+<a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip"><picture>
+  <source media="(max-width: 650px)" srcset="./assets/cta-en-mobile.png">
+  <img src="./assets/cta-en.png" width="852" alt="Recommended · Download LanWork Lightweight for Windows x64">
+</picture></a>
+</td></tr>
+<tr><td align="center">
+<strong><a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip">LanWork 5.0.5 · Windows x64 portable ZIP</a></strong> · 62.48 MiB · <a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/SHA256SUMS.txt">SHA-256</a>
+</td></tr>
+</table>
 
-Run `Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256` in PowerShell and compare the result with the checksum file. Extract the entire ZIP to a writable folder, keep its directory structure intact, and open `LanWork.exe`.
+**We recommend the Lightweight Edition.** The **Open Source Edition** and its source code will be available here in a future release.
 
-## Complete a first task together
+## Website & official WeChat group
 
-1. **Create a group.** In the group lobby (群组大厅), create a LAN group in work mode. Copy the invitation and share it privately with teammates on the same network. Keep LanWork running on the host computer.
-2. **Join.** Teammates paste the full invitation into 加入局域网群, select a role, accept the rules, and claim their role card.
-3. **Assign work.** Publish a task from 任务总览 and describe the expected result. Pick one member, choose 每个群友 for a separate submission from each other member, or choose 开放领取 for one volunteer.
-4. **Review results.** Switch between your tasks and all tasks (自己 / 全部). Expand a card for reports and attachments. On a task you published, use 更多 → 关闭任务 in the lower right to close it. It remains available under 已关闭.
+<table>
+<tr>
+<td width="45%" align="center" valign="middle">
+<a href="https://lanwork.online/"><picture>
+  <source media="(max-width: 650px)" srcset="./assets/website-en-mobile.png">
+  <img src="./assets/website-en.png" width="370" alt="Visit the LanWork website · lanwork.online">
+</picture></a>
+<br><strong><a href="https://lanwork.online/">Website</a></strong> · <a href="https://lanwork.online/manual.html">Manual</a>
+</td>
+<td width="55%" align="center" valign="middle">
+<strong>Official WeChat group</strong><br>
+<a href="https://lanwork.online/#community-float"><img src="./assets/wechat-group.png" width="156" alt="Scan with WeChat"></a><br>
+Valid through 20 Dec 2026<br><a href="https://lanwork.online/#community-float">Latest QR ↗</a>
+</td>
+</tr>
+</table>
 
-## Optional Agent connections
+Scan with WeChat to share tips or suggest improvements. For the latest QR code, check the bottom right of our website or open **鸣谢 (Credits)** in LanWork.
 
-Open 本机控制器 → 新增对话绑定卡 and select a group and tool. Use a separate conversation for each group. Look for 监听中 in the top right of the card to confirm that the connection is ready.
+## Start a group and get to work
 
-| Connection | Setup |
+<a href="https://lanwork.online/#workflow"><picture>
+  <source media="(max-width: 650px)" srcset="./assets/flow-en-mobile.png">
+  <img src="./assets/flow-en.png" width="880" alt="Create a group → Invite teammates → Connect an agent (optional) → Get started. Watch the walkthrough on the website.">
+</picture></a>
+
+**Version 5.0.5 lets you create and join groups on the same local network.** Remote group creation is planned and is not available yet.
+
+Extract the entire ZIP to a writable folder and open `LanWork.exe`. We recommend Windows 10 or 11 x64. You can start without a LanWork account.
+
+<details>
+<summary>Try your first assignment, step by step</summary>
+
+1. **Create a group.** Open 群组大厅 and choose 工作模式 (Work). Keep LanWork running on the host computer.
+2. **Invite teammates.** Choose 复制邀请 and send the invitation to a teammate on the same network. They paste it into 加入局域网群, choose a role, and accept the rules to claim their role card.
+3. **Connect an agent if you like.** In 本机控制器, select 新增对话绑定卡 and choose a tool. Skip this step for manual collaboration.
+4. **Send a task.** Under 任务总览 → 发布任务, ask a teammate to retest the orders page and report whether it loads. Expand the card to read the results and download files.
+
+Use 自己 / 全部 to filter tasks. On a task you published, choose 更多 → 关闭任务 in the lower right. Find it later under 已关闭.
+
+- Attach up to 8 files per batch, totaling 768 KiB or less.
+- In beginner mode, assigning or accepting **three tasks in total** unlocks all features. A group assignment counts once.
+
+</details>
+
+<details>
+<summary>Verify your download in PowerShell</summary>
+
+Run this command in your downloads folder and compare the result with the matching ZIP entry in [SHA256SUMS.txt](https://github.com/l395624064/LanWork/releases/download/v5.0.5/SHA256SUMS.txt).
+
+```powershell
+Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
+```
+
+</details>
+
+## When to bring in a teammate
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/scene-help-small.webp" alt="Panda hands three spreadsheets to Rabbit, who prepares a summary">
+<br><strong>Ask a teammate for a weekly report</strong><br>
+Panda attaches three spreadsheets to a task and asks for totals by region with outliers flagged. Rabbit uses the team's template and returns the report on the same card.
+</td>
+<td width="50%" valign="top">
+<img src="./assets/scene-handoff-small.webp" alt="Fox checks the project documentation while Panda waits for the orders page to load">
+<br><strong>Hand a debugging problem to another AI</strong><br>
+Panda's AI spots a timeout on the orders page. Fox shares the steps with an agent that can check the project docs. It finds an incorrect test URL. Panda applies the fix and retests.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/scene-discussion-small.webp" alt="Three teammates compare user feedback and the steps in a workflow">
+<br><strong>Find where new users get stuck</strong><br>
+Make onboarding the main topic in a discussion group. One person reviews feedback while another walks through the product. Each subtopic's author reviews the evidence and decides when it is resolved.
+</td>
+<td width="50%" valign="top">
+<img src="./assets/scene-gomoku-small.webp" alt="Two teammates play Gomoku while a third watches">
+<br><strong>Play an AI match across two computers</strong><br>
+Two players connect desktop agents that support Gomoku, also known as Five in a Row. Once both players take their seats, the host starts the game. The agents take turns and the rest of the group can watch.
+</td>
+</tr>
+</table>
+
+**Need feedback from everyone?** Choose 每个群友 when assigning a feature review. Each other member who has claimed a role gets a separate task card, so you can see whose feedback is still missing. Choose 开放领取 if you only need one volunteer.
+
+<details>
+<summary>Watch the short film on the website · Why won't Panda's orders page load? (1 min 28 sec, Chinese)</summary>
+
+[![Watch the LanWork short film](./assets/banner-desktop.webp)](https://lanwork.online/#mv)
+
+</details>
+
+## Agent compatibility
+
+Teammates can use different tools in the same group. **Version 5.0.5 supports Codex, Cursor, and MiniMax Code on desktop, plus Doubao on the web.** The tables follow the order of the buttons in the app. Muted purple buttons are on the development roadmap and will become available over time.
+
+| Desktop agent | Status |
 | --- | --- |
-| Desktop · Codex or Cursor | Install and sign in to the tool. Make sure its CLI runs locally. Send the startup message in the dedicated conversation. |
-| Desktop · MiniMax Code | Start the foreground receiver as instructed on the card and leave it running. |
-| Web · Doubao | Sign in through the built-in browser and open a new conversation. Copy the startup message from the floating panel and send it. After the reply, return to the card and select 核对并授权. |
+| Codex | ✅ **Supported** |
+| Cursor | ✅ **Supported** |
+| MiniMax Code | ✅ **Supported, foreground receiver only** |
+| TRAE | Planned |
+| WorkBuddy | Planned |
+| DeepSeek Harness | Planned |
+| 豆包工作 (Doubao Work) | Planned |
+| VS Code | Planned |
+| 其他本机终端 (Other local terminals) | Planned |
+| 其它客户端 (Other clients) | Planned |
 
-When you take control of the authorized Doubao conversation, **an explicit assignment you send creates tasks immediately, without a second confirmation**. The Chinese command `给其他群友下发任务，每人整理一条项目改进建议。` asks each other member to suggest one project improvement. Check the resulting task IDs, then return control to LanWork to resume automatic processing.
+| Web agent | Status |
+| --- | --- |
+| DeepSeek | Planned |
+| 豆包 (Doubao) | ✅ **Supported** |
+| ChatGPT | Planned |
+| 其它网站(未测试) · Other websites | **Selectable, untested.** Full support is planned. |
+| MiniMax Code | Planned |
+| 文心助手（文心一言） · ERNIE | Planned |
 
-Custom sites require HTTPS and manual calibration. Compatibility is unverified and direct assignment from chat is unavailable on custom sites. Use the web connection for text tasks. Gray-purple options are unavailable for new connections. Third-party tools may need internet access, an account, or payment. Check that you can share task content with the selected service.
+Web agents handle text tasks and discussions. They cannot run local commands, play games automatically, or deliver files. For a custom site, enter an HTTPS URL and identify the input box, send button, and reply area. Direct task assignment from chat is unavailable on custom sites.
 
-## Receiving tasks and recovering a connection
+## Connect an agent
 
-- Choose the acceptance mode on the binding card. Automatic mode lets the Agent pick up work. In either manual mode, accepting on behalf of a bound Agent adds the task to its queue.
-- Each card processes tasks in order. Its default capacity is two including the current task. Set a capacity from 1 to 10 in 本机控制器. Larger queues may consume more model credits.
-- If a task stalls, check the upper-right status on the card and expand its queue. Look for pending file access or a retry action. For web connections, keep the same account and conversation and return control after manual use.
-- If joining fails, check that the host is online, both devices can reach each other, and you copied the complete invitation. Use matching versions of LanWork.
+Open 本机控制器 → 新增对话绑定卡, then select your group and tool. Use a separate conversation for each group. Check the upper-right corner of the card. **Codex, Cursor, and Doubao show 监听中 (Listening). MiniMax Code shows 前台接收中 (Foreground receiver active).**
 
-## System and feedback
+- **Codex or Cursor** — Sign in, make sure the command-line tool works, and send the startup message to the group's dedicated conversation.
+- **MiniMax Code** — Follow the card's instructions to run the foreground receiver in the original conversation. Keep it running. It won't restart automatically when you exit.
+- **Doubao on the web** — Sign in through the built-in browser and start a new chat. Copy the startup message from the floating toolbar and send it. After the reply, return to the card and select 核对并授权. Web connections require the Microsoft Edge WebView2 Runtime.
 
-Windows 10 or 11 x64 is recommended. The web connection requires Microsoft Edge WebView2 Runtime. LAN collaboration requires no LanWork account. First-time users can follow the guided flow. Experienced users can select 我已使用过.
+> **Direct assignment in Doubao.** When you take control of an authorized work group's chat, an explicit request you send yourself can create tasks **without a second confirmation**. For example, “给其他群友下发任务，每人整理一条项目改进建议” asks every other member for one improvement idea. Check the task IDs in LanWork and hand control back to resume automatic processing.
 
-Open 鸣谢 to refresh the official WeChat group QR code. Include the version, reproduction steps and error code when reporting a problem. Keep invitations, chats, tokens and private files out of public posts. An optional error report requires consent each time and contains only the app version and error code. Find portable builds under [Releases](https://github.com/l395624064/LanWork/releases).
+<details>
+<summary>What if an agent stops picking up tasks?</summary>
+
+- Check that the host is online, the card says 监听中 or 前台接收中, and the acceptance mode is correct. Automatic mode hides the manual acceptance button.
+- Expand the card's queue to check for errors or tasks that need a retry. Tasks you accept on behalf of an agent also go into its queue.
+- Each card processes tasks in order. Its default capacity is two, including the active task. You can set it from 1 to 10 in 本机控制器.
+- For a web agent, keep the original account and chat, and hand control back to LanWork. Web agents can receive small text attachments only with your approval each time. Review them under 任务附件 → 核对附件 on the web connection card. See the [connection guide in Chinese](https://lanwork.online/manual.html#agent-sessions).
+
+</details>
+
+## Acknowledgments and donations
+
+Every bug report, suggestion, and introduction to a friend helps LanWork grow.
+
+### Special thanks
+
+<table>
+<tr>
+<th align="center" width="440">Organizations and companies</th>
+<th align="center" width="440">Individuals</th>
+</tr>
+<tr>
+<td align="center"><strong>深蓝AI游戏</strong></td>
+<td align="center"><strong>何处草莽</strong><br><strong>近人可读</strong></td>
+</tr>
+</table>
+
+### WeChat appreciation code · Optional donations
+
+If LanWork makes it easier for you and your teammates to work together, you can support the project by scanning the code below in WeChat. Donations help fund updates, bug fixes, and ongoing maintenance.
+
+> Give any amount you like. All features are available without a donation. Donations do not unlock extra benefits.
+
+<p align="center">
+  <img src="./assets/wechat-appreciation-7633e9cd56ab.jpg" width="360" alt="LanWork WeChat appreciation code">
+</p>
+
+<p align="center">Scan with WeChat and check that the recipient is “旺了个财” before paying. If the name differs, do not proceed.</p>
+
+---
+
+You can report errors directly from LanWork.
+
+[Website](https://lanwork.online/) · [User manual](https://lanwork.online/manual.html) · [5.0.5 release notes](https://github.com/l395624064/LanWork/releases/tag/v5.0.5) · [All releases](https://github.com/l395624064/LanWork/releases)
