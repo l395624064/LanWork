@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LanWork Community · 本机协作工作台</title>
+<link rel="icon" href="/sloth.webp"><link rel="stylesheet" href="/ui.css">
+<script defer src="/ui.js"></script>
+</head>
+<body>
+<header><img src="/sloth.webp" alt=""><b>LanWork</b><span>Community</span><a target="_blank" rel="noopener noreferrer" href="https://lanwork.online/">lanwork.online ↗</a></header>
+<div class="shell">
+<nav aria-label="工作区">
+  <small>工作区</small>
+  <button data-tab="tasks"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M9 4V2h6v2M8 11l3 3 5-6"/></svg>任务总览</button>
+  <button data-tab="workers"><svg viewBox="0 0 24 24"><path d="M12 2v5M2 10v5m20-5v5M8 21h8M9 10v4m6-4v4"/><rect x="5" y="6" width="14" height="12" rx="2"/></svg>本机控制器</button>
+  <button data-tab="group"><svg viewBox="0 0 24 24"><path d="M2 10l10-8 10 8M5 9v12h14V9M10 21v-8h4v8"/></svg>群组信息</button>
+  <small class="current">当前群组</small><strong id="room">正在读取…</strong>
+  <footer>●　仅本机运行</footer>
+</nav>
+<main>
+  <div class="line"><div><h1 id="title">任务总览</h1><p id="subtitle">本地示例使用固定回答，可随时暂停接收。</p></div><button data-action="view">刷新</button></div>
+  <p id="error" role="alert"></p>
+  <div id="content" aria-live="polite"></div>
+</main>
+</div>
+</body></html>

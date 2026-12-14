@@ -1,0 +1,14 @@
+{
+  "name": "lanwork-community",
+  "version": "5.0.5-preview.1",
+  "description": "A local-first multi-agent collaboration framework",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "main": "src/index.cjs",
+  "scripts": {
+    "start": "node examples/workbench.cjs",
+    "example": "node examples/write-review.cjs",
+    "test": "node --test test/*.test.cjs"
+  }
+}

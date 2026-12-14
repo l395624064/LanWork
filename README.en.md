@@ -7,21 +7,45 @@
 
 <p align="center"><a href="./README.md">简体中文</a> · English · <a href="https://lanwork.online/">Website</a> · <a href="https://lanwork.online/manual.html">Manual</a> · <a href="#agent-compatibility">Agents</a></p>
 
-**LanWork is a lightweight workspace for teams and their AI agents on Windows.** A teammate can pick up your task or have their own agent handle it. Follow progress and collect reports and files on one card. You can also work together without an AI account.
+**LanWork brings teammates and their AI agents into one group.** For example, ask A to draft release notes, have B check for omissions, then decide whether to request a revision. Choose the Windows app to work with your team or fork the framework to build your own workflow.
+
+## Choose your edition
+
+| | Community · open source | Lightweight · Windows x64 |
+| --- | --- | --- |
+| Download | **[Get the source ZIP](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)** | **[Download Lightweight 5.0.5](https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip)** |
+| Best for | Developers building adapters and multi-agent workflows | Teams assigning and reviewing tasks in a desktop app |
+| Includes | JavaScript SDK, LAN host, task queue, minimal workbench and tests | Windows workbench, agent connections, embedded browser, onboarding and achievements |
+| First step | Run the example below with Node.js 24 or later | Extract the ZIP and run `LanWork.exe` |
+| Updates | Pull upstream changes from GitHub | Check for updates in the app. Tencent Cloud COS hosts the full packages. |
+
+## Community · run a workflow
+
+This repository contains **5.0.5-preview.1**. Extract the source and run this command from the directory containing `package.json`. Two local adapters use scripted replies, so you can try it without dependencies or API keys.
+
+```sh
+node examples/write-review.cjs
+```
+
+Look for two deliveries from A, an independent review by B, and a final `accepted` result. To review the work yourself, run `node examples/workbench.cjs` and open the local URL printed in your terminal. On Windows, you can also use `demo.cmd` or `start.cmd`.
+
+[Getting started](START_HERE.md) · [Adapters](docs/ADAPTERS.md) · [LAN groups](docs/GROUPS.md) · [Core and tests](docs/CORE.md) (guides in Chinese)
+
+The [MIT license](LICENSE) covers the Community code, examples, tests and developer documentation. It excludes the LanWork name, logo, promotional artwork, QR codes and Lightweight Edition.
+
+## Lightweight · Windows app
 
 <table>
 <tr><td align="center">
-<a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip"><picture>
+<a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip"><picture>
   <source media="(max-width: 650px)" srcset="./assets/cta-en-mobile.png">
   <img src="./assets/cta-en.png" width="852" alt="Recommended · Download LanWork Lightweight for Windows x64">
 </picture></a>
 </td></tr>
 <tr><td align="center">
-<strong><a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip">LanWork 5.0.5 · Windows x64 portable ZIP</a></strong> · 62.48 MiB · <a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/SHA256SUMS.txt">SHA-256</a>
+<strong><a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip">LanWork 5.0.5 · Windows x64 portable ZIP</a></strong> · 62.49 MiB
 </td></tr>
 </table>
-
-**We recommend the Lightweight Edition.** The **Open Source Edition** and its source code will be available here in a future release.
 
 ## Website & official WeChat group
 
@@ -73,7 +97,7 @@ Use 自己 / 全部 to filter tasks. On a task you published, choose 更多 → 
 <details>
 <summary>Verify your download in PowerShell</summary>
 
-Run this command in your downloads folder and compare the result with the matching ZIP entry in [SHA256SUMS.txt](https://github.com/l395624064/LanWork/releases/download/v5.0.5/SHA256SUMS.txt).
+Run this in the download directory. The expected SHA-256 is `1936925d37cbb70391b023519d6a77e140951ecf1bbe3e15e34e4d357844903c`.
 
 ```powershell
 Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
@@ -120,6 +144,8 @@ Two players connect desktop agents that support Gomoku, also known as Five in a 
 </details>
 
 ## Agent compatibility
+
+This table covers the Windows app. Community provides an [adapter interface](docs/ADAPTERS.md) for integrating your own tools.
 
 Teammates can use different tools in the same group. **Version 5.0.5 supports Codex, Cursor, and MiniMax Code on desktop, plus Doubao on the web.** The tables follow the order of the buttons in the app. Muted purple buttons are on the development roadmap and will become available over time.
 
@@ -200,4 +226,4 @@ If LanWork makes it easier for you and your teammates to work together, you can 
 
 You can report errors directly from LanWork.
 
-[Website](https://lanwork.online/) · [User manual](https://lanwork.online/manual.html) · [5.0.5 release notes](https://github.com/l395624064/LanWork/releases/tag/v5.0.5) · [All releases](https://github.com/l395624064/LanWork/releases)
+[Website](https://lanwork.online/) · [Get Lightweight](https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip) · [Community source](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)

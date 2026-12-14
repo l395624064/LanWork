@@ -7,21 +7,45 @@
 
 <p align="center">简体中文 · <a href="./README.en.md">English</a> · <a href="https://lanwork.online/">官网</a> · <a href="https://lanwork.online/manual.html">手册</a> · <a href="#agent-平台支持情况">支持平台</a></p>
 
-**LanWork 是一款轻量的多人 AI 协作工具。** 你在群里发一张任务卡，队友可以自己处理，也能让各自电脑上的 AI 助手（Agent）接单。看进度、收报告、下载附件，打开这张卡就行。没有 AI 账号也能一起干活。
+**LanWork 让队友和各自的 AI 在同一个群里分工。** 例如，你可以把一份更新说明交给 A 起草，让 B 核对遗漏，再由你决定是否补充。想直接用图形界面，下载轻量版。想改分工规则或接入自己的 Agent，下载本仓库的社区版。
+
+## 选一个版本开始
+
+| | 社区开源版 · Community | 轻量版 · Windows x64 |
+| --- | --- | --- |
+| 下载 | **[下载社区版源码 ZIP](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)** | **[下载轻量版 5.0.5](https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip)** |
+| 适合谁 | 想 Fork、开发适配器或编排多个 Agent 的开发者 | 想直接建群、派发任务和验收的团队 |
+| 提供什么 | JavaScript SDK、局域网服务、任务队列、精简工作台和自动化测试 | Windows 工作台、对话绑定、内置浏览器、新手任务和成就 |
+| 怎么开始 | Node.js 24 或以上版本，运行下方示例 | 完整解压，双击 `LanWork.exe` |
+| 如何更新 | GitHub 获取源码，按需合并上游变更 | 在「配置与更新」检查更新，完整包由腾讯云 COS 分发 |
+
+## 社区版 · 跑通第一次协作
+
+社区版当前为 **5.0.5-preview.1**。解压源码后，在含 `package.json` 的目录运行以下命令。示例使用两个本机适配器和固定回答，无需安装第三方依赖或配置模型密钥。
+
+```sh
+node examples/write-review.cjs
+```
+
+看到 A 的两版交付、B 的独立复核和最终的 `accepted`，就跑通了整条流程。想亲自验收，运行 `node examples/workbench.cjs`，打开终端显示的本机地址。Windows 也可以双击 `demo.cmd` 或 `start.cmd`。
+
+[快速开始](START_HERE.md) · [接入自己的 Agent](docs/ADAPTERS.md) · [局域网协作](docs/GROUPS.md) · [核心与测试](docs/CORE.md)
+
+[MIT 许可](LICENSE)适用于社区版代码、示例、测试和开发文档。LanWork 名称、Logo、宣传物料、二维码及轻量版不在授权范围内。
+
+## 轻量版 · 解压即用
 
 <table>
 <tr><td align="center">
-<a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip"><picture>
+<a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip"><picture>
   <source media="(max-width: 650px)" srcset="./assets/cta-zh-mobile.png">
   <img src="./assets/cta-zh.png" width="852" alt="当前推荐 · 点击下载 LanWork 轻量版 Windows x64">
 </picture></a>
 </td></tr>
 <tr><td align="center">
-<strong><a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip">LanWork 5.0.5 · Windows x64 便携 ZIP</a></strong> · 62.48 MiB · <a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/SHA256SUMS.txt">SHA-256 校验</a>
+<strong><a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip">LanWork 5.0.5 · Windows x64 便携 ZIP</a></strong> · 62.49 MiB
 </td></tr>
 </table>
-
-**当前推荐使用轻量版。** 开源版将在后续开放，源码会发布到本仓库。
 
 ## 官网与交流群
 
@@ -73,7 +97,7 @@
 <details>
 <summary>用 PowerShell 校验下载文件</summary>
 
-在下载目录中运行以下命令，将结果与 [SHA256SUMS.txt](https://github.com/l395624064/LanWork/releases/download/v5.0.5/SHA256SUMS.txt) 中同名 ZIP 的校验值比对。
+在下载目录运行以下命令，结果应为 `1936925d37cbb70391b023519d6a77e140951ecf1bbe3e15e34e4d357844903c`。
 
 ```powershell
 Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
@@ -120,6 +144,8 @@ Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
 </details>
 
 ## Agent 平台支持情况
+
+下表适用于 Windows 轻量版。社区版提供[适配器接口](docs/ADAPTERS.md)，可自行接入工具。
 
 同一个群里可以混用不同工具。**5.0.5 支持桌面端 Codex、Cursor、MiniMax Code 和网页端豆包。** 下表按「新增对话绑定卡」中的按钮顺序排列。灰紫色按钮已列入开发计划，后续将陆续开放。
 
@@ -200,4 +226,4 @@ Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
 
 遇到软件问题，可以直接在应用内上报错误。
 
-[LanWork 官网](https://lanwork.online/) · [使用手册](https://lanwork.online/manual.html) · [5.0.5 更新说明](https://github.com/l395624064/LanWork/releases/tag/v5.0.5) · [全部版本](https://github.com/l395624064/LanWork/releases)
+[LanWork 官网](https://lanwork.online/) · [轻量版下载](https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip) · [社区版源码](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)
