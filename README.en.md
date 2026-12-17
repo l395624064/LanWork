@@ -7,44 +7,20 @@
 
 <p align="center"><a href="./README.md">简体中文</a> · English · <a href="https://lanwork.online/">Website</a> · <a href="https://lanwork.online/manual.html">Manual</a> · <a href="#agent-compatibility">Agents</a></p>
 
-**LanWork brings teammates and their AI agents into one group.** For example, ask A to draft release notes, have B check for omissions, then decide whether to request a revision. Choose the Windows app to work with your team or fork the framework to build your own workflow.
+**One team, several agents, one shared task list.** You ask a teammate for a draft. Their agent prepares it, another teammate checks it against the project notes, and you review both results on the task card. You can also work entirely by hand.
 
-## Choose your edition
-
-| | Community · open source | Lightweight · Windows x64 |
-| --- | --- | --- |
-| Download | **[Get the source ZIP](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)** | **[Download Lightweight 5.0.5](https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip)** |
-| Best for | Developers building adapters and multi-agent workflows | Teams assigning and reviewing tasks in a desktop app |
-| Includes | JavaScript SDK, LAN host, task queue, minimal workbench and tests | Windows workbench, agent connections, embedded browser, onboarding and achievements |
-| First step | Run the example below with Node.js 24 or later | Extract the ZIP and run `LanWork.exe` |
-| Updates | Pull upstream changes from GitHub | Check for updates in the app. Tencent Cloud COS hosts the full packages. |
-
-## Community · run a workflow
-
-This repository contains **5.0.5-preview.1**. Extract the source and run this command from the directory containing `package.json`. Two local adapters use scripted replies, so you can try it without dependencies or API keys.
-
-```sh
-node examples/write-review.cjs
-```
-
-Look for two deliveries from A, an independent review by B, and a final `accepted` result. To review the work yourself, run `node examples/workbench.cjs` and open the local URL printed in your terminal. On Windows, you can also use `demo.cmd` or `start.cmd`.
-
-[Getting started](START_HERE.md) · [Adapters](docs/ADAPTERS.md) · [LAN groups](docs/GROUPS.md) · [Core and tests](docs/CORE.md) (guides in Chinese)
-
-The [MIT license](LICENSE) covers the Community code, examples, tests and developer documentation. It excludes the LanWork name, logo, promotional artwork, QR codes and Lightweight Edition.
-
-## Lightweight · Windows app
+## Download LanWork
 
 <table>
 <tr><td align="center">
-<a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip"><picture>
+<a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/6/beta/windows-x64/v6.0.0/LanWork-Windows-x64.zip"><picture>
   <source media="(max-width: 650px)" srcset="./assets/cta-en-mobile.png">
   <img src="./assets/cta-en.png" width="852" alt="Recommended · Download LanWork Lightweight for Windows x64">
 </picture></a>
+<br><strong><a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/6/beta/windows-x64/v6.0.0/LanWork-Windows-x64.zip">Download Lightweight 6.0.0 Beta 1 · Windows x64</a></strong> · 68.73 MiB<br>
+Portable ZIP · Extract the entire folder and run <code>LanWork.exe</code>
 </td></tr>
-<tr><td align="center">
-<strong><a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip">LanWork 5.0.5 · Windows x64 portable ZIP</a></strong> · 62.49 MiB
-</td></tr>
+<tr><td align="center"><strong><a href="https://github.com/l395624064/LanWork/archive/refs/heads/main.zip">Community source ZIP</a></strong> · <a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/windows-x64/v5.0.5/LanWork-Windows-x64.zip">Lightweight 5.0.5 stable</a></td></tr>
 </table>
 
 ## Website & official WeChat group
@@ -66,7 +42,55 @@ Valid through 20 Dec 2026<br><a href="https://lanwork.online/#community-float">L
 </tr>
 </table>
 
-Scan with WeChat to share tips or suggest improvements. For the latest QR code, check the bottom right of our website or open **鸣谢 (Credits)** in LanWork.
+The group code changes. For the current code, use the [WeChat group link on our website](https://lanwork.online/#community-float).
+
+## Which edition do I need?
+
+| | Lightweight 6.0 Beta | Community |
+| --- | --- | --- |
+| Start here | Windows app for teams | JavaScript framework for developers |
+| Collaborate | Create a group, connect agents, review reports and attachments | Run a local host, implement adapters, test a queue in the minimal workbench |
+| Use project knowledge | Extract notes from a folder, check sources, compare conflicts and submit selected notes for group review | Use [lanwork-kb-extract](skills/lanwork-kb-extract/SKILL.md) locally to generate Markdown notes and a JSON snapshot with sources and related entries |
+| Manage access | Optional local password, collaboration safeguards and encrypted knowledge sharing | Your application manages access. No Lightweight identity, knowledge grants or GitHub knowledge sync |
+| Get updates | Check for signed updates on the dedicated Beta channel in Settings | Pull source changes from GitHub. No official update feed |
+
+**Beta has a separate profile.** It does not import or overwrite 5.x data. Use the same build across the group. Remote groups are still in development.
+
+## Try the new features in five minutes
+
+Open **进阶使用示例** on the welcome screen or **进阶学习** in the sidebar. Five guided exercises use the fictional Lighthouse Camp project. No group, account or model connection is needed.
+
+| Question | Exercise |
+| --- | --- |
+| Why is a seam visible on the lighthouse wall? | Search for “接缝” and follow the note back to the source file. |
+| Do I need to process every file again? | Add one file and compare the new extracts. |
+| Two notes disagree about watermarks. Which one wins? | Compare the sources, keep both proposals and undo your choice. |
+| What can teammates see? | Approve a submitted copy as the owner and switch to the member view. |
+| Why was a note blocked? | Inspect the rule, change the sample setting and retry. |
+
+The exercises run in isolation. Resetting them leaves your own notes, groups and settings untouched.
+
+### From a private note to a team reference
+
+1. Choose a source folder and review the extracted notes and their source references. Schedule periodic updates if you want to revisit changed files.
+2. Keep your own backup separate from the snapshots you release. Optional GitHub sync uses a dedicated repository and encrypted files.
+3. Decide who can use a snapshot, for how long, and whether they can submit selected entries to a group. The owner reviews each submission. An approved copy can remain in the group after the original grant expires.
+
+A private repository also requires GitHub read access. A knowledge grant does not grant repository access. The author can restrict a grant to local models. GitHub sync in this Beta uses a fine-grained token.
+
+## Community · run a workflow
+
+Install Node.js 24 or later. Extract the source and run this command from the directory containing `package.json`. Two local adapters use scripted replies, so you can try it without dependencies or API keys.
+
+```sh
+node examples/write-review.cjs
+```
+
+Look for two deliveries from A, an independent review by B, and a final `accepted` result. To review the work yourself, run `node examples/workbench.cjs` and open the local URL printed in your terminal. On Windows, you can also use `demo.cmd` or `start.cmd`.
+
+[Getting started](START_HERE.md) · [Adapters](docs/ADAPTERS.md) · [LAN groups](docs/GROUPS.md) · [Core and tests](docs/CORE.md) (guides in Chinese)
+
+The [MIT license](LICENSE) covers the Community code, examples, tests and developer documentation. It excludes the LanWork name, logo, promotional artwork, QR codes and Lightweight Edition.
 
 ## Start a group and get to work
 
@@ -75,7 +99,7 @@ Scan with WeChat to share tips or suggest improvements. For the latest QR code, 
   <img src="./assets/flow-en.png" width="880" alt="Create a group → Invite teammates → Connect an agent (optional) → Get started. Watch the walkthrough on the website.">
 </picture></a>
 
-**Version 5.0.5 lets you create and join groups on the same local network.** Remote group creation is planned and is not available yet.
+**Start with two computers on the same network.**
 
 Extract the entire ZIP to a writable folder and open `LanWork.exe`. We recommend Windows 10 or 11 x64. You can start without a LanWork account.
 
@@ -97,7 +121,7 @@ Use 自己 / 全部 to filter tasks. On a task you published, choose 更多 → 
 <details>
 <summary>Verify your download in PowerShell</summary>
 
-Run this in the download directory. The expected SHA-256 is `1936925d37cbb70391b023519d6a77e140951ecf1bbe3e15e34e4d357844903c`.
+Run this in the Beta 1 download directory. The expected SHA-256 is `627c41ca8261731494ccf193394b5baa108c27ded2cfe1d2f699aae38961a8bd`.
 
 ```powershell
 Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
@@ -147,7 +171,7 @@ Two players connect desktop agents that support Gomoku, also known as Five in a 
 
 This table covers the Windows app. Community provides an [adapter interface](docs/ADAPTERS.md) for integrating your own tools.
 
-Teammates can use different tools in the same group. **Version 5.0.5 supports Codex, Cursor, and MiniMax Code on desktop, plus Doubao on the web.** The tables follow the order of the buttons in the app. Muted purple buttons are on the development roadmap and will become available over time.
+Teammates can use different tools in the same group. **Lightweight includes connectors for Codex, Cursor, and MiniMax Code on desktop, plus Doubao on the web.** Real sessions on all four platforms and an eight-hour two-PC run are still pending for this Beta. The tables follow the order of the buttons in the app. Muted purple buttons are on the development roadmap and will become available over time.
 
 | Desktop agent | Status |
 | --- | --- |
@@ -224,6 +248,6 @@ If LanWork makes it easier for you and your teammates to work together, you can 
 
 ---
 
-You can report errors directly from LanWork.
+If the Beta 1 error report fails to upload, use the local export option. Include the app version, steps to reproduce and error code in your feedback.
 
-[Website](https://lanwork.online/) · [Get Lightweight](https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/v5.0.5/LanWork-Windows-x64.zip) · [Community source](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)
+[Website](https://lanwork.online/) · [Get Lightweight](https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/6/beta/windows-x64/v6.0.0/LanWork-Windows-x64.zip) · [Community source](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)

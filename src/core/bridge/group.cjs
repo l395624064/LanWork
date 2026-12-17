@@ -236,6 +236,7 @@ function transferParticipation(state,r,changes){
   for(const event of state.board?.events||[])if(event.role===who)event.role=identity.name;
   for(const key of Object.keys(state.receipts||{}))if(key.split('/')[1]===who)delete state.receipts[key];
   if(state.board?.players)for(const side of ['black','white'])if(state.board.players[side]===who)state.board.players[side]=former;
+  for(const item of state.knowledge||[])if(item.owner===who)item.owner=former;
 }
 function releaseSeat(state,r,time,reason,changes){
   forum.leave(state,r.id);
@@ -246,9 +247,6 @@ function releaseSeat(state,r,time,reason,changes){
   for(const task of state.tasks){
     if(!task.sessionOwners?.[r.id])continue;
     delete task.sessionOwners[r.id];changes[ROOT+'/任务/'+task.id+'.json']=task;
-  }
-  for(const item of state.knowledge||[]){
-    if(item.owner===r.id)item.owner=r.id+'@'+(entry?.id||'former');
   }
   if(state.board){
     if(state.board.spectators)delete state.board.spectators[r.id];

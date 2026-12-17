@@ -9,3 +9,17 @@ coverage/
 *.pem
 *.session
 .DS_Store
+__pycache__/
+*.py[cod]
+/skills/lanwork-kb-extract/demo-output/
+lanwork-kb.json
+inventory.json
+.checkpoint
+*.lwkey
+*.lwpkg
+*.lwkb
+*.lwgrant
+*.lwlicense
+*.lwbackup
+*.lwpack
+*.sealed

@@ -53,7 +53,7 @@ async function listen(group,{host='127.0.0.1',port=0}={}) {
   return serve(host,port,async(req,res)=>{
     if (req.url==='/api/workbench'&&req.method==='GET')
       return send(res,200,{protocol:1,transport:'lan',repo:group.repo});
-    // 5.0.5 clients use the historical local route name. Both routes stay on this host.
+    // Desktop clients use the historical local route name. Both routes stay on this host.
     if (!['/api/group','/api/github'].includes(req.url)) throw new BridgeError(404,'Unknown route');
     if ((req.headers['x-lanwork-protocol']??'1')!=='1')
       return send(res,409,{code:'LW-PROTOCOL-001',error:'Unsupported protocol'});

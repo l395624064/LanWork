@@ -47,10 +47,19 @@ async function join(url,repo,invite,role,confirmRules) {
 | --- | --- |
 | GET `/api/workbench` | 主机返回 `{protocol:1,transport:"lan",repo}` |
 | POST `/api/group` | JSON 请求包含 repo、op 和操作字段。请求头 `X-LanWork-Protocol: 1`，领取后使用 `Authorization: Bearer <token>` |
-| POST `/api/github` | 5.0.5 历史局域网路径。成员连接旧主机时指定 `legacyRoute:true`。这条路径只访问指定局域网主机 |
+| POST `/api/github` | 与轻量版 5.0.5 和 6.0 Beta 主机互通的局域网路径。社区成员连接轻量版时指定 `openMember(directory,{url,repo,legacyRoute:true})`，只访问该群主机 |
 | 失败 | HTTP 4xx 或 5xx，正文含 error。协议不兼容时返回 409 和 LW-PROTOCOL-001 |
 
 主机必须在本机初始化。成员接口拒绝以管理员令牌执行操作。单请求上限 1280 KiB。成员凭据、邀请码和数据目录均应保密。断开连接后用原目录和凭据恢复，不要重复创建身份。
+
+## 群知识送审与引用
+
+[完整示例](../examples/knowledge.cjs)用两个成员和一位群主演示以下步骤。所有数据都由示例生成。
+
+1. 成员自行挑选有权共享的内容，检查正文和相对出处后，显式调用 `call(token,'kbShare',{entry})`。条目字段为 `library`、`id`、`title`、`scope`、`body`、`source` 和 `location`。不要附带本机目录、整个快照或私人资料。
+2. 群主通过本机 `call(admin,'state')` 查看 `knowledge`。审核使用该记录的群内 `id`，与成员的本地条目编号不同。调用 `call(admin,'kbReview',{id,decision:'approved'})` 或选择 `returned` 退回。
+3. 派发者在任务正文写入 `[KB:群内编号]`，将占位文字换为已批准记录的编号。接单适配器需要显式开启[知识引用能力](ADAPTERS.md#群知识引用)。报告引用该编号时，队列携带所读版本的指纹，群主机核验后附加出处。
+4. 作者调用 `call(token,'kbWithdraw',{id})`。撤回后新的任务不能继续引用，既有报告和已交付的内容仍然保留。修订后需重新送审。角色转交后，新的持有人不会自动继承原作者的撤回权。
 
 ## 其他能力
 

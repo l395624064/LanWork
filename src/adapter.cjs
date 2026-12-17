@@ -4,6 +4,8 @@ function checkAdapter(adapter) {
     throw new TypeError('Invalid adapter id');
   for (const flag of ['background','attachments'])
     if (typeof adapter.capabilities?.[flag] !== 'boolean') throw new TypeError('Missing capability: '+flag);
+  if (adapter.capabilities.knowledge !== undefined && typeof adapter.capabilities.knowledge !== 'boolean')
+    throw new TypeError('Invalid capability: knowledge');
   if (typeof adapter.run !== 'function') throw new TypeError('Missing run(task, context)');
   for (const key of ['connect','disconnect'])
     if (adapter[key] !== undefined && typeof adapter[key] !== 'function') throw new TypeError(key);

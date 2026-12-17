@@ -1,6 +1,7 @@
 'use strict';
 const {randomBytes, randomUUID, createHash} = require('node:crypto');
 const {checkAdapter, normalize, report} = require('./adapter.cjs');
+const {cited} = require('./core/bridge/knowledge.cjs');
 
 const active = "('waiting','working','sending','ready')";
 function capacity(n) {
@@ -97,12 +98,15 @@ class AgentQueue {
     catch (err) { if (![403,409].includes(err.status)) throw err; }
   }
 
-  async _run(task, job) {
+  async _run(task, job, state) {
     const adapter = this.adapter;
     const files=[];
     if (adapter.capabilities.attachments) {
       for (const {id} of task.inputFiles??[]) files.push(await this.call('downloadFile',{id}));
     } else if (task.inputFiles?.length || task.deliveryRequirement==='image') throw Error('Unsupported attachments');
+    // Only the explicit group references in the task can be exposed to this adapter.
+    const refs = adapter.capabilities.knowledge ? cited(state,task.body) : [];
+    const citations = Object.fromEntries(refs.map(ref=>[ref.id,ref.fingerprint]));
     const controller = new AbortController();
     let timer;
     const timeout = new Promise((_,reject)=>{
@@ -116,6 +120,12 @@ class AgentQueue {
     const input = {id,title,body,from,deliveryRequirement,version:job.version,
       feedback:job.version ? task.reviews?.at(-1)?.comment : undefined};
     if (adapter.capabilities.attachments) input.files = files;
+    if (adapter.capabilities.knowledge) {
+      input.knowledge = refs.map(ref=>{
+        const {title,scope,body,source,location} = state.knowledge.find(item=>item.id===ref.id).entry;
+        return {id:ref.id,title,scope,body,source,location};
+      });
+    }
     try {
       const context = {operationId:job.operation, signal:controller.signal};
       const run = async()=>{
@@ -126,7 +136,11 @@ class AgentQueue {
         }
         return adapter.run(input,context);
       };
-      return normalize(await Promise.race([run(),timeout]),adapter.capabilities);
+      const result = normalize(await Promise.race([run(),timeout]),adapter.capabilities);
+      // Save the exact fingerprints alongside the answer, even across a lost receipt.
+      const used = cited(state, report(task.id,result), citations, true);
+      if (used.length) result.citations = Object.fromEntries(used.map(ref=>[ref.id,ref.fingerprint]));
+      return result;
     } finally { clearTimeout(timer); }
   }
 
@@ -175,7 +189,7 @@ class AgentQueue {
         } else {
           await this.call('sessionClaim',{id,queue:true,sessionProof:this.proof});
         }
-        answer = JSON.stringify(await this._run(task,job));
+        answer = JSON.stringify(await this._run(task,job,state));
         this._mark(operation,'sending',null,answer);
       }
       // A transport failure can happen before or after commit. Reclaim only undelivered work.
@@ -188,7 +202,7 @@ class AgentQueue {
       }
       const result = JSON.parse(answer);
       const state = await this.call('complete',{id,operationId:operation,
-        ...(version ? {version} : {sessionProof:this.proof}), report:report(id,result), files:result.files});
+        ...(version ? {version} : {sessionProof:this.proof}), report:report(id,result), files:result.files, citations:result.citations});
       const receipt = state.tasks.find(t=>t.id===id);
       if (!receipt?.done?.includes(state.me || 'creator')) throw Error('Delivery not confirmed');
       this._mark(operation,'delivered',null,answer);

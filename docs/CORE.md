@@ -1,6 +1,6 @@
 # 框架边界与验证
 
-本地预览 5.0.5-preview.1。群组通信沿用 LanWork 5.0.5 协议 1。SDK 入口版本为 `lanwork.community/1`。
+社区版 6.0.0-beta.1。与轻量版 6.0 Beta 互通时沿用局域网协议 1。SDK 入口版本为 `lanwork.community/1`。
 
 ## 分层
 
@@ -9,10 +9,12 @@
 | `src/core/bridge` | SQLite、成员和权限、任务状态、回执、附件、群组知识、讨论、游戏规则 | `node --test test/core.test.cjs` |
 | `src/group.cjs`、`src/member.cjs`、`src/http.cjs` | 主机和成员连接、协议检查、身份隔离 | `node --test test/lan.test.cjs` |
 | `src/queue.cjs`、`src/adapter.cjs` | 队列、适配器能力、交付报告、失败恢复 | `node --test test/queue.test.cjs` |
+| `skills/lanwork-kb-extract` | 一次性本地扫描，生成 Markdown、JSON、来源清单与基础关联 | 按[快速开始](../START_HERE.md)运行两组 Python 测试 |
+| `examples/knowledge.cjs` | 群内送审、引用、撤回的完整示例 | `node --test test/knowledge.test.cjs` |
 | `examples/workflow.cjs` | 角色分工、版本关联、发布者决策与终止条件 | `node --test test/workflow.test.cjs` |
 | `examples/workbench.cjs`、`web` | 本机工作台、展示示例状态和发布者操作 | 运行工作台并验证暂停、恢复、补交和验收 |
 
-保留原有 lan 群组逻辑，去除远端传输、远端席位、官方更新通道和发行服务。群组层保留旧协议中可选的角色回收规则。社区版不启动易用版桌面程序、内置浏览器或商业平台客户端。界面只使用基础标志和官网链接。
+保留局域网协作内核和成员权限。独立提炼脚本只向指定位置写本地文件。社区版不维护个人档案、授权密钥和仓库同步，不请求官方热更新。群组层保留旧协议中可选的角色回收规则。社区版不启动易用版桌面程序、内置浏览器或商业平台客户端。界面只使用基础标志和官网链接。
 
 ## 复核流程
 
