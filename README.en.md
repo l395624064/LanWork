@@ -221,9 +221,9 @@ Every bug report, suggestion, and introduction to a friend helps LanWork grow.
 
 <table>
 <tr>
-<td align="center" width="172"><strong>WeChat group</strong><br><a href="./assets/wechat-group.png"><img src="./assets/wechat-group.png" width="128" alt="Join the WeChat group"></a><br><sub>Valid through Dec 28, 2026 (UTC+8)</sub></td>
-<td align="center" width="172"><strong>Optional support</strong><br><a href="./assets/wechat-appreciation-7633e9cd56ab.jpg"><img src="./assets/wechat-appreciation-7633e9cd56ab.jpg" width="128" alt="WeChat appreciation code"></a><br><sub>Recipient · 旺了个财</sub></td>
-<td width="350"><sub>FRIENDS</sub><br><a href="https://github.com/l395624064/LumiGarden"><strong>LumiGarden · Desktop cinema ↗</strong></a><br><br>Watch a concert from several angles or settle into a seaside train for a movie.</td>
+<td align="center" width="210"><strong>WeChat group</strong><br><a href="./assets/wechat-group.png"><img src="./assets/wechat-group.png" width="180" alt="Join the WeChat group"></a><br><sub>Valid through Dec 28, 2026 (UTC+8)</sub></td>
+<td align="center" width="288"><strong>Optional support</strong><br><a href="./assets/wechat-appreciation-7633e9cd56ab.jpg"><img src="./assets/wechat-appreciation-view-7633e9cd56ab.svg" width="256" alt="WeChat appreciation code"></a><br><sub>Recipient · 旺了个财 · <a href="./assets/wechat-appreciation-7633e9cd56ab.jpg">Full size ↗</a></sub></td>
+<td width="220"><sub>FRIENDS</sub><br><a href="https://github.com/l395624064/LumiGarden"><strong>LumiGarden · Desktop cinema ↗</strong></a><br><br>Watch a concert from several angles or settle into a seaside train for a movie.</td>
 </tr>
 </table>
 

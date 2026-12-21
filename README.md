@@ -221,9 +221,9 @@ Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
 
 <table>
 <tr>
-<td align="center" width="172"><strong>微信交流群</strong><br><a href="./assets/wechat-group.png"><img src="./assets/wechat-group.png" width="128" alt="微信交流群二维码"></a><br><sub>有效至 2026 年 12 月 28 日（北京时间）</sub></td>
-<td align="center" width="172"><strong>微信赞赏</strong><br><a href="./assets/wechat-appreciation-7633e9cd56ab.jpg"><img src="./assets/wechat-appreciation-7633e9cd56ab.jpg" width="128" alt="微信赞赏码"></a><br><sub>收款方 · 旺了个财</sub></td>
-<td width="350"><sub>友链</sub><br><a href="https://github.com/l395624064/LumiGarden"><strong>LumiGarden · 光影箱庭 ↗</strong></a><br><br>多开几个机位看演唱会，或坐上海上列车，换个世界看电影。</td>
+<td align="center" width="210"><strong>微信交流群</strong><br><a href="./assets/wechat-group.png"><img src="./assets/wechat-group.png" width="180" alt="微信交流群二维码"></a><br><sub>有效至 2026 年 12 月 28 日（北京时间）</sub></td>
+<td align="center" width="288"><strong>微信赞赏</strong><br><a href="./assets/wechat-appreciation-7633e9cd56ab.jpg"><img src="./assets/wechat-appreciation-view-7633e9cd56ab.svg" width="256" alt="微信赞赏码"></a><br><sub>收款方 · 旺了个财 · <a href="./assets/wechat-appreciation-7633e9cd56ab.jpg">查看原图 ↗</a></sub></td>
+<td width="220"><sub>友链</sub><br><a href="https://github.com/l395624064/LumiGarden"><strong>LumiGarden · 光影箱庭 ↗</strong></a><br><br>多开几个机位看演唱会，或坐上海上列车，换个世界看电影。</td>
 </tr>
 </table>
 
