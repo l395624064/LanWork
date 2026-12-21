@@ -1,11 +1,11 @@
 <h1 align="center">
-<a href="https://lanwork.online/"><picture>
+<a href="https://github.com/l395624064/LanWork/releases"><picture>
   <source media="(max-width: 650px)" srcset="./assets/cover-zh-mobile.png">
   <img src="./assets/cover-zh.png" width="880" alt="LanWork · 你的 AI，我的 AI，一起开工。">
 </picture></a>
 </h1>
 
-<p align="center">简体中文 · <a href="./README.en.md">English</a> · <a href="https://lanwork.online/">官网</a> · <a href="https://lanwork.online/manual.html">手册</a> · <a href="#agent-平台支持情况">支持平台</a></p>
+<p align="center">简体中文 · <a href="./README.en.md">English</a> · <a href="https://github.com/l395624064/LanWork/releases">版本发布</a> · <a href="./docs/MANUAL.md">手册</a> · <a href="#agent-平台支持情况">支持平台</a></p>
 
 **把队友和各自的 AI 拉进一个群，一起开工。** 你发一张任务卡，请同事起草更新说明，另一位同事用自己的 Agent 对照项目笔记查漏。报告和附件都回到任务卡上，你可以直接验收。没有 Agent 也可以手动协作。
 
@@ -13,36 +13,29 @@
 
 <table>
 <tr><td align="center">
-<a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/6/beta/windows-x64/v6.0.0/LanWork-Windows-x64.zip"><picture>
+<a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip"><picture>
   <source media="(max-width: 650px)" srcset="./assets/cta-zh-mobile.png">
   <img src="./assets/cta-zh.png" width="852" alt="当前推荐 · 点击下载 LanWork 轻量版 Windows x64">
 </picture></a>
-<br><strong><a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/6/beta/windows-x64/v6.0.0/LanWork-Windows-x64.zip">下载轻量版 6.0.0 Beta 1 · Windows x64</a></strong> · 68.73 MiB<br>
-免安装 ZIP · 完整解压后双击 <code>LanWork.exe</code>
+<br><strong><a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip">下载轻量版 6.0.0 Beta 2 · Windows x64</a></strong> · 68.45 MiB<br>
+免安装 ZIP · 完整解压后双击 <code>LanWork.exe</code> · <a href="./docs/MANUAL.md#start">启动与更新说明</a>
 </td></tr>
-<tr><td align="center"><strong><a href="https://github.com/l395624064/LanWork/archive/refs/heads/main.zip">下载社区开源版源码 ZIP</a></strong>　·　<a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/windows-x64/v5.0.5/LanWork-Windows-x64.zip">轻量版 5.0.5 稳定版</a></td></tr>
+<tr><td align="center"><strong><a href="https://github.com/l395624064/LanWork/archive/refs/heads/main.zip">下载社区开源版源码 ZIP</a></strong>　·　<a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip">轻量版 5.0.5 稳定版</a></td></tr>
 </table>
 
-## 官网与交流群
+<a name="community"></a>
+## 使用帮助与交流
 
-<table>
-<tr>
-<td width="45%" align="center" valign="middle">
-<a href="https://lanwork.online/"><picture>
-  <source media="(max-width: 650px)" srcset="./assets/website-zh-mobile.png">
-  <img src="./assets/website-zh.png" width="370" alt="访问 LanWork 官网 · lanwork.online">
-</picture></a>
-<br><strong><a href="https://lanwork.online/">官网</a></strong> · <a href="https://lanwork.online/manual.html">手册</a>
-</td>
-<td width="55%" align="center" valign="middle">
-<strong>官方微信交流群</strong><br>
-<a href="https://lanwork.online/#community-float"><img src="./assets/wechat-group.png" width="156" alt="微信扫码入群"></a><br>
-有效至 2026.12.20<br><a href="https://lanwork.online/#community-float">最新群码 ↗</a>
-</td>
-</tr>
-</table>
+| [查看使用手册](./docs/MANUAL.md) | [按错误码排查](./docs/MANUAL.md#qa) | [反馈问题与建议](https://github.com/l395624064/LanWork/issues) |
+| :---: | :---: | :---: |
 
-群码会更换。若图片已失效，请打开[官网右下角的交流群入口](https://lanwork.online/#community-float)查看最新群码。
+<p align="center">
+  <strong>官方微信交流群</strong><br>
+  <a href="./assets/wechat-group.png"><img src="./assets/wechat-group.png" width="196" alt="微信交流群二维码"></a><br>
+  微信扫码加入 · 有效至 2026 年 12 月 28 日（北京时间）
+</p>
+
+**Beta 2 更新**　中途退出新手模式，下次启动可选「继续新手模式」或「我已使用过」。临时进入完整工作台后，原来的新手进度仍然保留。
 
 ## 选哪个版本？
 
@@ -94,9 +87,9 @@ node examples/write-review.cjs
 
 ## 拉个群，马上开工
 
-<a href="https://lanwork.online/#workflow"><picture>
+<a href="./docs/MANUAL.md#workflow"><picture>
   <source media="(max-width: 650px)" srcset="./assets/flow-zh-mobile.png">
-  <img src="./assets/flow-zh.png" width="880" alt="创建群 → 拉队友 → 绑定 Agent（可选）→ 开工。点击查看官网演示。">
+  <img src="./assets/flow-zh.png" width="880" alt="创建群 → 拉队友 → 绑定 Agent（可选）→ 开工。点击查看操作步骤。">
 </picture></a>
 
 **先让两台电脑接入同一个局域网。**
@@ -121,7 +114,7 @@ node examples/write-review.cjs
 <details>
 <summary>用 PowerShell 校验下载文件</summary>
 
-在 Beta 1 下载目录运行以下命令，结果应为 `627c41ca8261731494ccf193394b5baa108c27ded2cfe1d2f699aae38961a8bd`。
+在 Beta 2 下载目录运行以下命令，结果应为 `b2d30947ca4e34b685d807e88337e880b8119ba22eae24f9f8c9c81cda980664`。
 
 ```powershell
 Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
@@ -159,13 +152,6 @@ Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
 </table>
 
 **想收齐每个人的意见？** 例如全组试用一个新功能，发布任务时选「每个群友」，除你以外的每位已领卡成员都会收到一张独立任务卡。谁交了反馈、谁还没交，一眼就能看清。只需要一人帮忙时，选「开放领取」即可。
-
-<details>
-<summary>看官网短片 · 熊猫的订单页为什么一直转圈？（1 分 28 秒）</summary>
-
-[![在 LanWork 官网播放《看熊猫怎么摇人儿》](./assets/banner-desktop.webp)](https://lanwork.online/#mv)
-
-</details>
 
 ## Agent 平台支持情况
 
@@ -213,7 +199,7 @@ Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
 - 核对群主是否在线、绑定卡是否显示「监听中」或「前台接收中」，以及「接单方式」是否符合预期。自动接单时不显示手动接受按钮。
 - 展开绑定卡的任务队列，检查异常和重试提示。手动替 Agent 接下的任务也会进入队列。
 - 每张卡按顺序执行，默认容量为 2 项，包含执行中的任务。可在本机控制器设为 1 至 10 项。
-- 网页端请保留原账号和专用对话，确认已将控制权交还给 LanWork。网页 Agent 只接收逐次授权的小型文本附件，入口在网页绑定卡的「任务附件 → 核对附件」。更多步骤见[对话绑定说明](https://lanwork.online/manual.html#agent-sessions)。
+- 网页端请保留原账号和专用对话，确认已将控制权交还给 LanWork。网页 Agent 只接收逐次授权的小型文本附件，入口在网页绑定卡的「任务附件 → 核对附件」。更多步骤见[对话绑定说明](./docs/MANUAL.md#agent-sessions)。
 
 </details>
 
@@ -248,6 +234,6 @@ Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
 
 ---
 
-Beta 1 的在线报错上传可能失败。可改用「本地导出」，反馈时请附版本号、操作步骤和错误码。
+如果报错上传失败，可选择「本地导出」。反馈时请附版本号、操作步骤和错误码。
 
-[LanWork 官网](https://lanwork.online/) · [轻量版下载](https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/6/beta/windows-x64/v6.0.0/LanWork-Windows-x64.zip) · [社区版源码](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)
+[使用手册](./docs/MANUAL.md) · [轻量版下载](https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip) · [社区版源码](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)

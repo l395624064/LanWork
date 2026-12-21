@@ -1,11 +1,11 @@
 <h1 align="center">
-<a href="https://lanwork.online/"><picture>
+<a href="https://github.com/l395624064/LanWork/releases"><picture>
   <source media="(max-width: 650px)" srcset="./assets/cover-en-mobile.png">
   <img src="./assets/cover-en.png" width="880" alt="LanWork · Bring your AI to the team.">
 </picture></a>
 </h1>
 
-<p align="center"><a href="./README.md">简体中文</a> · English · <a href="https://lanwork.online/">Website</a> · <a href="https://lanwork.online/manual.html">Manual</a> · <a href="#agent-compatibility">Agents</a></p>
+<p align="center"><a href="./README.md">简体中文</a> · English · <a href="https://github.com/l395624064/LanWork/releases">Releases</a> · <a href="./docs/MANUAL.md">Manual (中文)</a> · <a href="#agent-compatibility">Agents</a></p>
 
 **One team, several agents, one shared task list.** You ask a teammate for a draft. Their agent prepares it, another teammate checks it against the project notes, and you review both results on the task card. You can also work entirely by hand.
 
@@ -13,36 +13,29 @@
 
 <table>
 <tr><td align="center">
-<a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/6/beta/windows-x64/v6.0.0/LanWork-Windows-x64.zip"><picture>
+<a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip"><picture>
   <source media="(max-width: 650px)" srcset="./assets/cta-en-mobile.png">
   <img src="./assets/cta-en.png" width="852" alt="Recommended · Download LanWork Lightweight for Windows x64">
 </picture></a>
-<br><strong><a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/6/beta/windows-x64/v6.0.0/LanWork-Windows-x64.zip">Download Lightweight 6.0.0 Beta 1 · Windows x64</a></strong> · 68.73 MiB<br>
-Portable ZIP · Extract the entire folder and run <code>LanWork.exe</code>
+<br><strong><a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip">Download Lightweight 6.0.0 Beta 2 · Windows x64</a></strong> · 68.45 MiB<br>
+Portable ZIP · Extract the entire folder and run <code>LanWork.exe</code> · <a href="./docs/MANUAL.md#start">Setup guide (中文)</a>
 </td></tr>
-<tr><td align="center"><strong><a href="https://github.com/l395624064/LanWork/archive/refs/heads/main.zip">Community source ZIP</a></strong> · <a href="https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/windows-x64/v5.0.5/LanWork-Windows-x64.zip">Lightweight 5.0.5 stable</a></td></tr>
+<tr><td align="center"><strong><a href="https://github.com/l395624064/LanWork/archive/refs/heads/main.zip">Community source ZIP</a></strong> · <a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip">Lightweight 5.0.5 stable</a></td></tr>
 </table>
 
-## Website & official WeChat group
+<a name="community"></a>
+## Help and community
 
-<table>
-<tr>
-<td width="45%" align="center" valign="middle">
-<a href="https://lanwork.online/"><picture>
-  <source media="(max-width: 650px)" srcset="./assets/website-en-mobile.png">
-  <img src="./assets/website-en.png" width="370" alt="Visit the LanWork website · lanwork.online">
-</picture></a>
-<br><strong><a href="https://lanwork.online/">Website</a></strong> · <a href="https://lanwork.online/manual.html">Manual</a>
-</td>
-<td width="55%" align="center" valign="middle">
-<strong>Official WeChat group</strong><br>
-<a href="https://lanwork.online/#community-float"><img src="./assets/wechat-group.png" width="156" alt="Scan with WeChat"></a><br>
-Valid through 20 Dec 2026<br><a href="https://lanwork.online/#community-float">Latest QR ↗</a>
-</td>
-</tr>
-</table>
+| [User manual (中文)](./docs/MANUAL.md) | [Troubleshooting by code (中文)](./docs/MANUAL.md#qa) | [Report a problem](https://github.com/l395624064/LanWork/issues) |
+| :---: | :---: | :---: |
 
-The group code changes. For the current code, use the [WeChat group link on our website](https://lanwork.online/#community-float).
+<p align="center">
+  <strong>Official WeChat group</strong><br>
+  <a href="./assets/wechat-group.png"><img src="./assets/wechat-group.png" width="196" alt="WeChat group invitation"></a><br>
+  Scan in WeChat · Valid through December 28, 2026 (UTC+8)
+</p>
+
+**New in Beta 2** · If you close LanWork during onboarding, the next launch lets you resume or open the full workspace for that session. Your progress is saved.
 
 ## Which edition do I need?
 
@@ -94,9 +87,9 @@ The [MIT license](LICENSE) covers the Community code, examples, tests and develo
 
 ## Start a group and get to work
 
-<a href="https://lanwork.online/#workflow"><picture>
+<a href="./docs/MANUAL.md#workflow"><picture>
   <source media="(max-width: 650px)" srcset="./assets/flow-en-mobile.png">
-  <img src="./assets/flow-en.png" width="880" alt="Create a group → Invite teammates → Connect an agent (optional) → Get started. Watch the walkthrough on the website.">
+  <img src="./assets/flow-en.png" width="880" alt="Create a group → Invite teammates → Connect an agent (optional) → Get started. Open the step-by-step guide in Chinese.">
 </picture></a>
 
 **Start with two computers on the same network.**
@@ -121,7 +114,7 @@ Use 自己 / 全部 to filter tasks. On a task you published, choose 更多 → 
 <details>
 <summary>Verify your download in PowerShell</summary>
 
-Run this in the Beta 1 download directory. The expected SHA-256 is `627c41ca8261731494ccf193394b5baa108c27ded2cfe1d2f699aae38961a8bd`.
+Run this in the Beta 2 download directory. The expected SHA-256 is `b2d30947ca4e34b685d807e88337e880b8119ba22eae24f9f8c9c81cda980664`.
 
 ```powershell
 Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
@@ -159,13 +152,6 @@ Two players connect desktop agents that support Gomoku, also known as Five in a 
 </table>
 
 **Need feedback from everyone?** Choose 每个群友 when assigning a feature review. Each other member who has claimed a role gets a separate task card, so you can see whose feedback is still missing. Choose 开放领取 if you only need one volunteer.
-
-<details>
-<summary>Watch the short film on the website · Why won't Panda's orders page load? (1 min 28 sec, Chinese)</summary>
-
-[![Watch the LanWork short film](./assets/banner-desktop.webp)](https://lanwork.online/#mv)
-
-</details>
 
 ## Agent compatibility
 
@@ -213,7 +199,7 @@ Open 本机控制器 → 新增对话绑定卡, then select your group and tool.
 - Check that the host is online, the card says 监听中 or 前台接收中, and the acceptance mode is correct. Automatic mode hides the manual acceptance button.
 - Expand the card's queue to check for errors or tasks that need a retry. Tasks you accept on behalf of an agent also go into its queue.
 - Each card processes tasks in order. Its default capacity is two, including the active task. You can set it from 1 to 10 in 本机控制器.
-- For a web agent, keep the original account and chat, and hand control back to LanWork. Web agents can receive small text attachments only with your approval each time. Review them under 任务附件 → 核对附件 on the web connection card. See the [connection guide in Chinese](https://lanwork.online/manual.html#agent-sessions).
+- For a web agent, keep the original account and chat, and hand control back to LanWork. Web agents can receive small text attachments only with your approval each time. Review them under 任务附件 → 核对附件 on the web connection card. See the [connection guide in Chinese](./docs/MANUAL.md#agent-sessions).
 
 </details>
 
@@ -248,6 +234,6 @@ If LanWork makes it easier for you and your teammates to work together, you can 
 
 ---
 
-If the Beta 1 error report fails to upload, use the local export option. Include the app version, steps to reproduce and error code in your feedback.
+If a report fails to upload, use local export and include your version, steps to reproduce, and error code in an issue.
 
-[Website](https://lanwork.online/) · [Get Lightweight](https://lanwork-downloads-1258142635.cos.ap-guangzhou.myqcloud.com/updates/6/beta/windows-x64/v6.0.0/LanWork-Windows-x64.zip) · [Community source](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)
+[Manual (中文)](./docs/MANUAL.md) · [Get Lightweight](https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip) · [Community source](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)

@@ -2,7 +2,7 @@
 
 用 JavaScript 组织多个 Agent 和真人协作。示例里，A 写维护清单，B 检查遗漏，发布者决定是否需要补充。
 
-[LanWork 官网](https://lanwork.online/) · [接入自己的 Agent](docs/ADAPTERS.md) · [群组与局域网](docs/GROUPS.md) · [框架边界](docs/CORE.md)
+[LanWork GitHub](https://github.com/l395624064/LanWork) · [接入自己的 Agent](docs/ADAPTERS.md) · [群组与局域网](docs/GROUPS.md) · [框架边界](docs/CORE.md)
 
 ## 先运行
 
