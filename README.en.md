@@ -13,11 +13,11 @@
 
 <table>
 <tr><td align="center">
-<a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip"><picture>
+<a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.3/LanWork-Windows-x64.zip"><picture>
   <source media="(max-width: 650px)" srcset="./assets/cta-en-mobile.png">
   <img src="./assets/cta-en.png" width="852" alt="Recommended · Download LanWork Lightweight for Windows x64">
 </picture></a>
-<br><strong><a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip">Download Lightweight 6.0.0 Beta 2 · Windows x64</a></strong> · 68.45 MiB<br>
+<br><strong><a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.3/LanWork-Windows-x64.zip">Download Lightweight 6.0.0 Beta 3 · Windows x64</a></strong> · 68.42 MiB<br>
 Portable ZIP · Extract the entire folder and run <code>LanWork.exe</code> · <a href="./docs/MANUAL.md#start">Setup guide (中文)</a>
 </td></tr>
 <tr><td align="center"><strong><a href="https://github.com/l395624064/LanWork/archive/refs/heads/main.zip">Community source ZIP</a></strong> · <a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip">Lightweight 5.0.5 stable</a></td></tr>
@@ -35,7 +35,7 @@ Portable ZIP · Extract the entire folder and run <code>LanWork.exe</code> · <a
   Scan in WeChat · Valid through December 28, 2026 (UTC+8)
 </p>
 
-**New in Beta 2** · If you close LanWork during onboarding, the next launch lets you resume or open the full workspace for that session. Your progress is saved.
+**New in Beta 3** · Preview and download application and agent error reports locally. LanWork no longer uploads diagnostic reports. Please upgrade manually from older builds.
 
 ## Which edition do I need?
 
@@ -45,7 +45,7 @@ Portable ZIP · Extract the entire folder and run <code>LanWork.exe</code> · <a
 | Collaborate | Create a group, connect agents, review reports and attachments | Run a local host, implement adapters, test a queue in the minimal workbench |
 | Use project knowledge | Extract notes from a folder, check sources, compare conflicts and submit selected notes for group review | Use [lanwork-kb-extract](skills/lanwork-kb-extract/SKILL.md) locally to generate Markdown notes and a JSON snapshot with sources and related entries |
 | Manage access | Optional local password, collaboration safeguards and encrypted knowledge sharing | Your application manages access. No Lightweight identity, knowledge grants or GitHub knowledge sync |
-| Get updates | Check for signed updates on the dedicated Beta channel in Settings | Pull source changes from GitHub. No official update feed |
+| Get updates | Open GitHub Releases from Settings. Download the ZIP manually or install a signed local update. | Pull source changes from GitHub. No official update feed |
 
 **Beta has a separate profile.** It does not import or overwrite 5.x data. Use the same build across the group. Remote groups are still in development.
 
@@ -114,7 +114,7 @@ Use 自己 / 全部 to filter tasks. On a task you published, choose 更多 → 
 <details>
 <summary>Verify your download in PowerShell</summary>
 
-Run this in the Beta 2 download directory. The expected SHA-256 is `b2d30947ca4e34b685d807e88337e880b8119ba22eae24f9f8c9c81cda980664`.
+Run this in the Beta 3 download directory. The expected SHA-256 is `4e89bc9e598bcd1237f3821329aff2e26e29f14c55fdefbe5c249d98fad100fe`.
 
 ```powershell
 Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
@@ -234,6 +234,6 @@ If LanWork makes it easier for you and your teammates to work together, you can 
 
 ---
 
-If a report fails to upload, use local export and include your version, steps to reproduce, and error code in an issue.
+Download the error report locally. When filing an issue, include the version, steps to reproduce, and error code.
 
-[Manual (中文)](./docs/MANUAL.md) · [Get Lightweight](https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip) · [Community source](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)
+[Manual (中文)](./docs/MANUAL.md) · [Get Lightweight](https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.3/LanWork-Windows-x64.zip) · [Community source](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)

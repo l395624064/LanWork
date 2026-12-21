@@ -1,13 +1,13 @@
 # LanWork 轻量版使用手册
 
-Windows x64 · 6.0.0 Beta 2　[下载完整包](https://github.com/l395624064/LanWork/releases/tag/v6.0.0-beta.2)　[社区版开发指南](../START_HERE.md)　[反馈问题](https://github.com/l395624064/LanWork/issues)
+Windows x64 · 6.0.0 Beta 3　[下载完整包](https://github.com/l395624064/LanWork/releases/tag/v6.0.0-beta.3)　[社区版开发指南](../START_HERE.md)　[反馈问题](https://github.com/l395624064/LanWork/issues)
 
 [启动与更新](#start) · [创建或加入群组](#workflow) · [绑定 Agent](#agent-sessions) · [任务与交付](#tasks) · [知识库](#extraction) · [错误码](#qa)
 
 <a name="start"></a>
 ## 第一次打开或从旧版升级
 
-把 ZIP **完整解压到新目录**，保留 `LanWork.exe` 和 `Packages` 的相对位置。双击 `LanWork.exe`。从 Beta 1 升级前，先暂停接单、备份数据并退出旧实例。Beta 使用独立于 5.x 的档案。
+把 ZIP **完整解压到新目录**，保留 `LanWork.exe` 和 `Packages` 的相对位置。双击 `LanWork.exe`。从 Beta 1 或 Beta 2 升级前，先暂停接单、备份数据并退出旧实例。Beta 使用独立于 5.x 的档案。
 
 | 你的情况 | 打开软件后怎么选 |
 | --- | --- |
@@ -16,7 +16,7 @@ Windows x64 · 6.0.0 Beta 2　[下载完整包](https://github.com/l395624064/La
 | 新手任务中途关闭了软件 | 下次启动选「继续新手模式」接着做。也可选「我已使用过」临时进入工作台，下次启动仍能继续。无需重置配置。 |
 | 想先试用知识库或协作保护 | 打开「进阶使用示例」，或从「进阶学习」进入。示例数据和操作与日常档案隔离。 |
 
-**获取新版本**　「配置与更新」检查腾讯云 COS 上的签名更新。GitHub 发布的 Beta 包与应用内更新可能不同步。要使用这里的 Beta 2，请在 [Releases](https://github.com/l395624064/LanWork/releases) 选择对应版本，下载 Windows ZIP 和同一版本的 `SHA256SUMS.txt`。在下载目录打开 PowerShell，运行 `Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256`，核对结果后再解压。
+**获取新版本**　在「配置与更新」点「查看发布版本」，进入 [GitHub Releases](https://github.com/l395624064/LanWork/releases) 选择目标版本。下载 Windows ZIP 和同一版本的 `SHA256SUMS.txt`，在下载目录运行 `Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256`。核对通过后再解压。已有本机签名增量包时，可选择更新目录。
 
 <a name="workflow"></a>
 ## 从建群到第一张任务卡
@@ -61,7 +61,11 @@ Windows x64 · 6.0.0 Beta 2　[下载完整包](https://github.com/l395624064/La
 <a name="qa"></a>
 ## 按错误码排查
 
-先在当前页面刷新，核对上一次操作是否已经成功，再决定是否重试。反馈时请附软件版本、操作步骤和错误码。若上传失败可先本地导出。
+先在当前页面刷新，核对上一次操作是否已经成功，再决定是否重试。
+
+**保存本机报错**　点错误弹窗或对话卡中的「下载报错日志」。在预览中核对版本和错误码，选择「下载到本地」。
+
+**保存 Agent 报错**　把 Agent 给出的标准报错 JSON 粘贴进左下角「Agent 报错日志」。核对阶段和警告名称，校验通过后下载。文件保存在浏览器的下载目录，或你选择的位置。LanWork 不会上传报错日志。
 
 <!-- lanwork:qa:start -->
 

@@ -13,11 +13,11 @@
 
 <table>
 <tr><td align="center">
-<a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip"><picture>
+<a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.3/LanWork-Windows-x64.zip"><picture>
   <source media="(max-width: 650px)" srcset="./assets/cta-zh-mobile.png">
   <img src="./assets/cta-zh.png" width="852" alt="当前推荐 · 点击下载 LanWork 轻量版 Windows x64">
 </picture></a>
-<br><strong><a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip">下载轻量版 6.0.0 Beta 2 · Windows x64</a></strong> · 68.45 MiB<br>
+<br><strong><a href="https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.3/LanWork-Windows-x64.zip">下载轻量版 6.0.0 Beta 3 · Windows x64</a></strong> · 68.42 MiB<br>
 免安装 ZIP · 完整解压后双击 <code>LanWork.exe</code> · <a href="./docs/MANUAL.md#start">启动与更新说明</a>
 </td></tr>
 <tr><td align="center"><strong><a href="https://github.com/l395624064/LanWork/archive/refs/heads/main.zip">下载社区开源版源码 ZIP</a></strong>　·　<a href="https://github.com/l395624064/LanWork/releases/download/v5.0.5/LanWork-Windows-x64.zip">轻量版 5.0.5 稳定版</a></td></tr>
@@ -35,7 +35,7 @@
   微信扫码加入 · 有效至 2026 年 12 月 28 日（北京时间）
 </p>
 
-**Beta 2 更新**　中途退出新手模式，下次启动可选「继续新手模式」或「我已使用过」。临时进入完整工作台后，原来的新手进度仍然保留。
+**Beta 3 更新**　普通报错和 Agent 报错都可预览后下载到本地。软件不再上传诊断信息。旧版用户请手动下载新包。
 
 ## 选哪个版本？
 
@@ -45,7 +45,7 @@
 | 群组与任务 | Windows 工作台、对话绑定、内置浏览器、任务验收 | JavaScript SDK、局域网服务、任务队列、精简工作台 |
 | 项目经验 | 绑定资料目录、增量提炼、核对出处、处理冲突、送审到群 | 用 [lanwork-kb-extract](skills/lanwork-kb-extract/SKILL.md) 在本地生成 Markdown 笔记、JSON 快照、出处和基础关联 |
 | 身份和权限 | 可选本地密码、协作保护、知识库加密同步与定向授权 | 应用自行管理权限，不包含轻量版账号、知识库授权和 GitHub 知识库绑定 |
-| 更新 | 「配置与更新」从腾讯云 COS 检查 Beta 签名更新 | 从 GitHub 获取源码，自行合并变更，不连接官方热更新服务 |
+| 更新 | 「配置与更新」打开 GitHub 发布页，手动下载完整包。支持本地签名更新和回退 | 从 GitHub 获取源码，自行合并变更，不连接官方热更新服务 |
 
 **Beta 使用独立档案**，不会导入或覆盖 5.x 数据。建议同组使用同一版本。远端群暂未开放。
 
@@ -114,7 +114,7 @@ node examples/write-review.cjs
 <details>
 <summary>用 PowerShell 校验下载文件</summary>
 
-在 Beta 2 下载目录运行以下命令，结果应为 `b2d30947ca4e34b685d807e88337e880b8119ba22eae24f9f8c9c81cda980664`。
+在 Beta 3 下载目录运行以下命令，结果应为 `4e89bc9e598bcd1237f3821329aff2e26e29f14c55fdefbe5c249d98fad100fe`。
 
 ```powershell
 Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
@@ -234,6 +234,6 @@ Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
 
 ---
 
-如果报错上传失败，可选择「本地导出」。反馈时请附版本号、操作步骤和错误码。
+报错时可选「下载报错日志」。如需反馈，请附版本号、操作步骤和错误码。
 
-[使用手册](./docs/MANUAL.md) · [轻量版下载](https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.2/LanWork-Windows-x64.zip) · [社区版源码](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)
+[使用手册](./docs/MANUAL.md) · [轻量版下载](https://github.com/l395624064/LanWork/releases/download/v6.0.0-beta.3/LanWork-Windows-x64.zip) · [社区版源码](https://github.com/l395624064/LanWork/archive/refs/heads/main.zip)
