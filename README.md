@@ -29,11 +29,7 @@
 | [查看使用手册](./docs/MANUAL.md) | [按错误码排查](./docs/MANUAL.md#qa) | [反馈问题与建议](https://github.com/l395624064/LanWork/issues) |
 | :---: | :---: | :---: |
 
-<p align="center">
-  <strong>官方微信交流群</strong><br>
-  <a href="./assets/wechat-group.png"><img src="./assets/wechat-group.png" width="196" alt="微信交流群二维码"></a><br>
-  微信扫码加入 · 有效至 2026 年 12 月 28 日（北京时间）
-</p>
+[微信交流群、赞赏与友链 ↓](#friends)
 
 **Beta 3 更新**　普通报错和 Agent 报错都可预览后下载到本地。软件不再上传诊断信息。旧版用户请手动下载新包。
 
@@ -220,17 +216,18 @@ Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
 </tr>
 </table>
 
-### 微信赞赏码 · 自愿捐赠
+<a name="friends"></a>
+### 交流、赞赏与友链
 
-如果 LanWork 帮你和伙伴们更轻松地协作，欢迎通过微信扫码支持项目。捐赠将用于软件更新、问题修复和日常维护。
+<table>
+<tr>
+<td align="center" width="172"><strong>微信交流群</strong><br><a href="./assets/wechat-group.png"><img src="./assets/wechat-group.png" width="128" alt="微信交流群二维码"></a><br><sub>有效至 2026 年 12 月 28 日（北京时间）</sub></td>
+<td align="center" width="172"><strong>微信赞赏</strong><br><a href="./assets/wechat-appreciation-7633e9cd56ab.jpg"><img src="./assets/wechat-appreciation-7633e9cd56ab.jpg" width="128" alt="微信赞赏码"></a><br><sub>收款方 · 旺了个财</sub></td>
+<td width="350"><sub>友链</sub><br><a href="https://github.com/l395624064/LumiGarden"><strong>LumiGarden · 光影箱庭 ↗</strong></a><br><br>多开几个机位看演唱会，或坐上海上列车，换个世界看电影。</td>
+</tr>
+</table>
 
-> 金额随心，不捐赠也能正常使用全部功能。捐赠不附带额外权益。
-
-<p align="center">
-  <img src="./assets/wechat-appreciation-7633e9cd56ab.jpg" width="360" alt="LanWork 微信赞赏码">
-</p>
-
-<p align="center">请用微信扫一扫，核对收款方为「旺了个财」后再付款。如有不符，请勿付款。</p>
+<sub>点击二维码可放大。赞赏自愿，用于项目维护，不影响功能使用。付款前请核对收款方，名称不符请勿付款。</sub>
 
 ---
 

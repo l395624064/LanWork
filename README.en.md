@@ -29,11 +29,7 @@ Portable ZIP · Extract the entire folder and run <code>LanWork.exe</code> · <a
 | [User manual (中文)](./docs/MANUAL.md) | [Troubleshooting by code (中文)](./docs/MANUAL.md#qa) | [Report a problem](https://github.com/l395624064/LanWork/issues) |
 | :---: | :---: | :---: |
 
-<p align="center">
-  <strong>Official WeChat group</strong><br>
-  <a href="./assets/wechat-group.png"><img src="./assets/wechat-group.png" width="196" alt="WeChat group invitation"></a><br>
-  Scan in WeChat · Valid through December 28, 2026 (UTC+8)
-</p>
+[WeChat group, support and friends ↓](#friends)
 
 **New in Beta 3** · Preview and download application and agent error reports locally. LanWork no longer uploads diagnostic reports. Please upgrade manually from older builds.
 
@@ -220,17 +216,18 @@ Every bug report, suggestion, and introduction to a friend helps LanWork grow.
 </tr>
 </table>
 
-### WeChat appreciation code · Optional donations
+<a name="friends"></a>
+### Community, support & friends
 
-If LanWork makes it easier for you and your teammates to work together, you can support the project by scanning the code below in WeChat. Donations help fund updates, bug fixes, and ongoing maintenance.
+<table>
+<tr>
+<td align="center" width="172"><strong>WeChat group</strong><br><a href="./assets/wechat-group.png"><img src="./assets/wechat-group.png" width="128" alt="Join the WeChat group"></a><br><sub>Valid through Dec 28, 2026 (UTC+8)</sub></td>
+<td align="center" width="172"><strong>Optional support</strong><br><a href="./assets/wechat-appreciation-7633e9cd56ab.jpg"><img src="./assets/wechat-appreciation-7633e9cd56ab.jpg" width="128" alt="WeChat appreciation code"></a><br><sub>Recipient · 旺了个财</sub></td>
+<td width="350"><sub>FRIENDS</sub><br><a href="https://github.com/l395624064/LumiGarden"><strong>LumiGarden · Desktop cinema ↗</strong></a><br><br>Watch a concert from several angles or settle into a seaside train for a movie.</td>
+</tr>
+</table>
 
-> Give any amount you like. All features are available without a donation. Donations do not unlock extra benefits.
-
-<p align="center">
-  <img src="./assets/wechat-appreciation-7633e9cd56ab.jpg" width="360" alt="LanWork WeChat appreciation code">
-</p>
-
-<p align="center">Scan with WeChat and check that the recipient is “旺了个财” before paying. If the name differs, do not proceed.</p>
+<sub>Click either code to enlarge it. Donations support maintenance and unlock no extra features. Check the recipient before paying. If the name differs, do not proceed.</sub>
 
 ---
 
