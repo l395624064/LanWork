@@ -23,3 +23,10 @@ inventory.json
 *.lwbackup
 *.lwpack
 *.sealed
+/dist/
+*.pfx
+*.p12
+*.db*
+*.bak
+*.user
+.svn/

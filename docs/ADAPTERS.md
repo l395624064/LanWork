@@ -1,5 +1,7 @@
 # 替换一位 Agent
 
+[桌面端、网页端、标准输入输出示例](./AGENTS.md) · [群组与权限](./GROUPS.md)
+
 在项目根目录保存下面的 `my-agent.cjs`，执行 `node my-agent.cjs`。示例只替换 A，沿用 B 的复核代码。将 `run` 替换为你自有工具的调用即可。
 
 ~~~js
@@ -66,3 +68,7 @@ main().catch(e=>{console.error(e.message);process.exitCode=1});
 - `delivered` 表示收到交付回执，验收结论仍以群组内的 `review` 为准。
 
 接入新的适配器时先运行 `node --test test/queue.test.cjs test/workflow.test.cjs`。参考 `test/workflow.test.cjs` 增加自己的能力、重试与断开用例。
+
+### 串行等待与失败
+
+领取阶段若另一项任务占着串行位置，队列保持 waiting，poll() 返回 null。下一次轮询继续使用同一个任务及操作编号。其他领取冲突、实际执行失败或中断仍保留明确状态。不能把所有 409 都当成可自动重试的等待。

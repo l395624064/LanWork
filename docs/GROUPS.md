@@ -47,7 +47,7 @@ async function join(url,repo,invite,role,confirmRules) {
 | --- | --- |
 | GET `/api/workbench` | 主机返回 `{protocol:1,transport:"lan",repo}` |
 | POST `/api/group` | JSON 请求包含 repo、op 和操作字段。请求头 `X-LanWork-Protocol: 1`，领取后使用 `Authorization: Bearer <token>` |
-| POST `/api/github` | 与轻量版 5.0.5 和 6.0 Beta 主机互通的局域网路径。社区成员连接轻量版时指定 `openMember(directory,{url,repo,legacyRoute:true})`，只访问该群主机 |
+| POST `/api/github` | 与轻量版群主互通的局域网路径，已在 7.0 主机实现上进行本机 HTTP 回归。社区成员连接轻量版时指定 `openMember(directory,{url,repo,legacyRoute:true})`，只访问该群主机 |
 | 失败 | HTTP 4xx 或 5xx，正文含 error。协议不兼容时返回 409 和 LW-PROTOCOL-001 |
 
 主机必须在本机初始化。成员接口拒绝以管理员令牌执行操作。单请求上限 1280 KiB。成员凭据、邀请码和数据目录均应保密。断开连接后用原目录和凭据恢复，不要重复创建身份。
@@ -67,3 +67,18 @@ async function join(url,repo,invite,role,confirmRules) {
 - 群组知识按 `kbShare → kbReview → kbWithdraw` 管理，只有审核通过后对其他成员可见。知识条目来源是相对路径，内容由用户显式提交。
 - `init({kind:'discussion'})` 和 `init({kind:'game'})` 可创建其他类型的群组。讨论主话题、投票和时限字段可参考 `test/fixtures/check_forum.cjs`。五子棋规则位于 `src/core/games/gomoku`。
 - 参考 `test/fixtures/check_dispatch_group.cjs` 了解群发、交接和关闭。参考 `test/fixtures/check_delivery.cjs` 了解附件和补交。
+
+## 群组策略
+
+群主可使用下列设置。先读取当前配置，以便服务端识别并拒绝过期的覆盖。普通成员无权更改群级设置。
+
+~~~js
+const state = await group.call(group.admin,'state');
+const current = state.groupSettings.guard6 || {};
+await group.call(group.admin,'groupSettings',{
+  serial:'group', guard6Base:current,
+  guard6:{...current, noFiles:true, noTransfer:true, perMinute:6}
+});
+~~~
+
+在同一群按发布者限制每分钟新派发批次。重复提交同一操作编号不重复扣减。noFiles 限制附件，noTransfer 限制关联派单和转派。types 可列出要限制的任务类型名称。把 guard6 设为空对象可清空这些限制。serial 可选 group（全群串行）或 member（按成员串行）。这些限制只约束群内操作，不能替代操作系统权限。

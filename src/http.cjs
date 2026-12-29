@@ -40,7 +40,10 @@ async function serve(host,port,route) {
       await route(req,res);
     } catch (error) {
       const status=Number.isInteger(error.status)?error.status:500;
-      if (!res.headersSent) send(res,status,{error:status>=500?'Service unavailable':error.message});
+      if (!res.headersSent) send(res,status,{
+        error:status>=500?'Service unavailable':error.message,
+        ...(error instanceof BridgeError && error.code==='LW-SERIAL-BUSY' ? {code:error.code} : {})
+      });
       else res.destroy();
     }
   });

@@ -1,6 +1,10 @@
 'use strict';
 class BridgeError extends Error {
-  constructor(status, message) { super(message); this.status = status; }
+  constructor(status, message, code) {
+    super(message);
+    this.status = status;
+    if (code) this.code = code;
+  }
 }
 class Conflict extends Error {}
 function repoName(value) {

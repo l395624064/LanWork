@@ -75,6 +75,7 @@ function settingsView(state,admin=false,key){
   const s=state.groupSettings||{};
   const taskTemplates=templates(state);
   return {hostCard:s.hostCard,announcement:s.announcement||'',paused:!!s.paused,dissolved:!!s.dissolved,
+    ...(s.guard6?{guard6:s.guard6}:{}),
     ...(state.kind==='game'?{playersFirst:s.playersFirst!==false}:{}),
     ...(state.kind==='work'?{reviewMode:s.reviewMode??'auto'}:{}),
     showTaskPeople:s.showTaskPeople!==false,joinOpen:s.joinOpen!==false,serial:s.serial||'group',taskTemplates,taskTypes:taskTemplates.filter(t=>!t.disabled).map(t=>t.name),
@@ -91,6 +92,39 @@ function checkAccess(state,user,op){
   if(state.groupSettings?.paused&&!['state','downloadFile','confirmRules','readNotice','notices','leaveGroup','sessionRetire'].includes(op)&&!settingsOps.has(op))fail(409,'群组已暂停，请等待群主恢复');
   if(!user.admin&&!['leaveGroup','sessionRetire'].includes(op)&&state.roles.find(r=>r.id===user.me)?.disabled)fail(403,'当前角色已被停用');
 }
+function guardSettings(value){
+  if(!value||typeof value!=='object'||Array.isArray(value))fail(400,'群限制应为对象');
+  const settings={};
+  for(const [key,v] of Object.entries(value)){
+    if(['noFiles','noTransfer'].includes(key)&&typeof v==='boolean'){if(v)settings[key]=true}
+    else if(key==='perMinute'&&Number.isSafeInteger(v)&&v>0)settings[key]=v;
+    else if(key==='types'&&Array.isArray(v)&&v.length<=64&&v.every(x=>typeof x==='string'&&x.trim()&&x.length<=160&&!/[\u0000-\u001f]/.test(x)))settings[key]=[...new Set(v)];
+    else fail(400,'群限制字段或格式无效');
+  }
+  return settings;
+}
+function guardAction(state,user,d){
+  const settings=state.groupSettings?.guard6;
+  if(!settings)return;
+  const s=guardSettings(settings);
+  const t=state.tasks.find(task=>task.id===d.id);
+  const dispatch=d.op==='task'||d.op==='reassignTask';
+  const accepting=d.op==='sessionClaim'||d.op==='start'||(d.op==='accept'&&d.accept===true);
+  if(s.noTransfer&&(d.op==='reassignTask'||d.op==='task'&&d.parentId!==undefined||accepting&&t?.parentId))
+    fail(403,'L3 · 群主已限制关联派单和转派');
+  if(s.noFiles&&(d.op==='downloadFile'||['materials','task','complete'].includes(d.op)&&d.files?.length||
+      d.op==='task'&&(d.needFiles||['image','file'].includes(d.deliveryRequirement))||
+      accepting&&(t?.inputFiles?.length||t?.needFiles||['image','file'].includes(t?.deliveryRequirement))))
+    fail(403,'L3 · 群主已限制附件');
+  if(accepting&&s.types?.includes(t?.type))fail(403,'L3 · 群主已限制此类任务');
+  if(dispatch&&s.perMinute){
+    // Receipts are checked before this point. Count each new batch in the same group transaction.
+    const now=Date.now(),actor=user.me||'creator';
+    const log=(state.guardDispatches||[]).filter(r=>now-r.at<60000);
+    if(log.filter(r=>r.actor===actor).length>=s.perMinute)fail(429,'L3 · 已达群主设置的每分钟派单上限，请稍后再试');
+    state.guardDispatches=[...log,{at:now,actor}];
+  }
+}
 function configure(state,user,d,changes){
   if(!user.admin)fail(403,'只有创建者可以管理群组');
   const s=state.groupSettings??={};
@@ -98,6 +132,11 @@ function configure(state,user,d,changes){
     s.inviteNonce=crypto.randomBytes(16).toString('hex');delete s.invite;
   }
   if(d.op==='groupSettings'){
+    if(d.guard6!==undefined){
+      if(d.guard6Base!==undefined&&JSON.stringify(s.guard6||{})!==JSON.stringify(d.guard6Base))
+        fail(409,'群限制已变化，请刷新后重新预览');
+      s.guard6=guardSettings(d.guard6);
+    }
     if(d.autoReclaimMinutes!==undefined){
       if(!Number.isInteger(d.autoReclaimMinutes)||d.autoReclaimMinutes<0||d.autoReclaimMinutes>43200)
         fail(400,'自动回收时间须为 0–43200 整数分钟，0 表示关闭');
@@ -225,6 +264,7 @@ function createTask(state,user,d,id,time){
   const types=templates(state).filter(t=>!t.disabled);
   const template=d.typeId!==undefined?types.find(t=>t.id===d.typeId):d.type===undefined?types[0]:types.find(t=>t.name===d.type);
   if(!template||(d.type!==undefined&&template.name!==d.type))fail(400,'请选取群主已发布的任务类型');
+  if(state.groupSettings?.guard6?.types?.includes(template.name))fail(403,'L3 · 群主已限制此类任务');
   const typeTemplate={id:template.id,name:template.name,kv:{...template.kv}};
   const reviewed=!standard&&state.kind==='work'&&(d.workflow==='reviewed'||d.body===undefined||!d.body);
   const task={id,from:user.me||'creator',title:field(d.title,160,'任务名称'),type:template.name,typeTemplate,
@@ -319,5 +359,5 @@ function checkStart(state,t,user){
     t.phase='running';
   }
 }
-module.exports={settingsOps,flowOps,settingsView,checkJoin,checkAccess,configure,createTask,reportTemplate,validateReport,occupies,
+module.exports={guardAction,settingsOps,flowOps,settingsView,checkJoin,checkAccess,configure,createTask,reportTemplate,validateReport,occupies,
   flowWrite,checkStart,saveFiles,publicCard,outputPolicy};

@@ -26,7 +26,7 @@ function openMember(directory,{url,repo,legacyRoute=false}) {
     const response=await fetch(url+(legacyRoute?'/api/github':'/api/group'),{method:'POST',headers,redirect:'error',
       body:JSON.stringify({...fields,op,repo}),signal:AbortSignal.timeout(15000)});
     const result=await response.json();
-    if (!response.ok) throw new BridgeError(response.status,result.error);
+    if (!response.ok) throw new BridgeError(response.status,result.error,result.code);
     return result;
   }
   return {db,keep,repo,call,close:()=>db.close()};

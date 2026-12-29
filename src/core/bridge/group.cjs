@@ -483,6 +483,7 @@ function bridgeService({repo,store,adminKey,privateKey}){
           if(d.op==='gameState')return gameView(state,user);
           if(d.op==='state'||d.op==='pollTasks')return view(state,user,privateKey);
           if(d.op==='downloadFile'){
+            collab.guardAction(state,user,d);
             if(d.allOutputs===true)return require('./delivery.cjs').download(state,d.id);
             const f=state.files?.[d.id];if(!f||!Object.hasOwn(f,'data'))fail(404,'未找到此附件');
             return f;
@@ -496,6 +497,7 @@ function bridgeService({repo,store,adminKey,privateKey}){
             receipt=[d.op,user.me,d.operationId.toLowerCase()].join('/');
             if(state.receipts[receipt])return d.op==='task'?taskResult(state,user,state.receipts[receipt]):view(state,user,privateKey);
           }
+          collab.guardAction(state,user,d);
           const boundOps=['sessionClaim','sessionRelease','reviewTask','planTask','progressTask','start','complete','accept'];
           const target=boundOps.includes(d.op)?state.tasks.find(t=>t.id===d.id):null;
           if(target?.waitingFor&&d.op!=='sessionRelease')fail(409,'原任务正在等待关联任务，请先恢复原任务');
@@ -510,7 +512,7 @@ function bridgeService({repo,store,adminKey,privateKey}){
           if(target && (d.op==='start'||d.op==='sessionClaim')){
             const shared=collab.settingsView(state).serial==='group';
             const occupied=state.tasks.some(t=>t.id!==target.id&&collab.occupies(t,shared?null:user.me));
-            if(occupied)fail(409,'当前串行范围内已有任务由另一位执行者处理');
+            if(occupied)throw new BridgeError(409,'当前串行范围内已有任务由另一位执行者处理','LW-SERIAL-BUSY');
           }
           if(state.forum&&['task','discuss'].includes(d.op))fail(409,'本群只允许围绕固定主话题创建子话题');
           if(d.op==='forum'){

@@ -187,7 +187,17 @@ class AgentQueue {
         if (version) {
           if (task.review!=='revision' || task.deliveryVersion!==version) throw Error('Stale revision');
         } else {
-          await this.call('sessionClaim',{id,queue:true,sessionProof:this.proof});
+          try {
+            await this.call('sessionClaim',{id,queue:true,sessionProof:this.proof});
+          } catch (error) {
+            // A serial slot was held by another worker. No claim was made and
+            // no adapter ran. Keep this operation and its original FIFO order.
+            // Older protocol-1 hosts return the exact message without a code.
+            if (error.status!==409 || (error.code!=='LW-SERIAL-BUSY' &&
+                error.message!=='当前串行范围内已有任务由另一位执行者处理')) throw error;
+            this._mark(operation,'waiting');
+            return null;
+          }
         }
         answer = JSON.stringify(await this._run(task,job,state));
         this._mark(operation,'sending',null,answer);

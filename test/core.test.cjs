@@ -8,7 +8,7 @@ for (const file of fs.readdirSync(path.join(__dirname,'fixtures')).filter(f=>f.e
     const work = fs.mkdtempSync(path.join(os.tmpdir(),'lw-regression-'));
     t.after(()=>fs.rmSync(work,{recursive:true,force:true}));
     const p = spawnSync(process.execPath,[path.join(__dirname,'fixtures',file),
-      path.resolve(__dirname,'../src/core'),work], {encoding:'utf8', timeout:60000});
+      path.resolve(__dirname,'../src/core'),work], {encoding:'utf8', timeout:60000, windowsHide:true});
     assert.equal(p.status,0,p.stderr || p.error?.message || p.stdout);
     t.diagnostic(p.stdout.trim());
   });
