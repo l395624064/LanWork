@@ -207,6 +207,13 @@ Every bug report, suggestion, and introduction to a friend helps LanWork grow.
 
 <table>
 <tr>
+<td align="center" width="440"><a href="https://chatgpt.com/"><img src="./assets/chatgpt.png" width="64" height="64" alt="ChatGPT icon by OpenAI"><br><strong>GPT</strong></a><br><sub>OpenAI</sub></td>
+<td align="center" width="440"><a href="https://github.com/thsottiaux"><img src="./assets/tibo.jpg" width="64" height="64" alt="GitHub avatar of Thibault Sottiaux"><br><strong>Tibo</strong></a><br><sub>Thibault Sottiaux</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
 <th align="center" width="440">Organizations and companies</th>
 <th align="center" width="440">Individuals</th>
 </tr>

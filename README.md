@@ -207,6 +207,13 @@ Get-FileHash .\LanWork-Windows-x64.zip -Algorithm SHA256
 
 <table>
 <tr>
+<td align="center" width="440"><a href="https://chatgpt.com/"><img src="./assets/chatgpt.png" width="64" height="64" alt="OpenAI 的 ChatGPT 图标"><br><strong>GPT</strong></a><br><sub>OpenAI</sub></td>
+<td align="center" width="440"><a href="https://github.com/thsottiaux"><img src="./assets/tibo.jpg" width="64" height="64" alt="Thibault Sottiaux 的 GitHub 头像"><br><strong>Tibo</strong></a><br><sub>Thibault Sottiaux</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
 <th align="center" width="440">组织／企业</th>
 <th align="center" width="440">个人</th>
 </tr>
